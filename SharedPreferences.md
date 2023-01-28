@@ -1,8 +1,10 @@
 The application uses the following keys in SharedPreferences:
 
+* STATUS: 
+** "running" when in an active game, playing a level; 
+** "completed", when the last level has been completed.
 * MAXSTAGE: number of the highest level that has been completed
 * LASTSTAGE: number of the level that was last played (but not necessarily finished). May be less or greater than MAXSTAGE.
-* STATUS: "running" when in an active game, playing a level; "completed", when the last level has been completed.
 * global: JSON-encoded string. Data that is not level-related. Such as global setting, but also the number of available coins.
 * levels: JSON-encoded string. Data on each of the levels, such as coins gathered and available.
 * upgrades: JSON-encoded string. Data on the heroes, i.e. which heroes are hired and to which upgrade
