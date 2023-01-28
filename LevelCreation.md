@@ -1,3 +1,5 @@
+# Creating new levels
+
 ## General
 
 The levels are defined in stage.kt. 
