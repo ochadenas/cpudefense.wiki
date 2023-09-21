@@ -10,3 +10,33 @@ The table shows the game's "tech tree".
 | Hollerith  | | Turing | Lovelace | |
 
 
+<!DOCTYPE html>
+
+<html>
+<head>
+	
+	
+	<title></title>
+	<meta name="generator" content="LibreOffice 7.5.4.1 (Linux)"/>
+	<style type="text/css">
+		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
+		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
+		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
+		comment { display:none;  } 
+	</style>
+	
+</head>
+
+<body>
+
+
+Eco | General | Chips |   |  
+-- | -- | -- | -- | --
+  |   | SUB | SHR | MEM
+Hollerithincreases starting cash |   | Turingincreases chip speed | Lovelaceincreases chip speed |  
+  |   |   |   |  
+
+
+</body>
+
+</html>
