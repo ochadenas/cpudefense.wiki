@@ -9,7 +9,13 @@ If you think that another constellation of heroes will suit your strategy better
 
 # Tree
 
-The table shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level.
+The diagram shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level.
+
+There are three types, or "families" of heroes:
+1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
+2. Heroes that give "economical" advantages, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne).
+3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
+
 
 
 ```mermaid
@@ -50,12 +56,4 @@ graph TD;
     class knuth,nn mem
 
 ```
-
-## Classification
-
-There are three types, or "families" of heroes:
-1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
-2. Heroes that give "economical" advantages, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne).
-3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
-
 
