@@ -10,13 +10,8 @@ The table shows the game's "tech tree".
 | Hollerith  | | Turing | Lovelace | |
 
 
-<!DOCTYPE html>
-
 <html>
-<head>
-	
-	
-	<title></title>
+
 	<meta name="generator" content="LibreOffice 7.5.4.1 (Linux)"/>
 	<style type="text/css">
 		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
