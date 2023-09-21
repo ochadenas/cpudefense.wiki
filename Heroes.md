@@ -6,12 +6,6 @@ Heroes can be "bought" each time you start a new level in the game. Use the blue
 
 If you think that another constellation of heroes will suit your strategy better, you can reset your heroes and get back the coins spent for them. _Up to version 1.19, this is free. However, this may change in future versions._
 
-# Classification
-
-There are three types, or "families" of heroes:
-1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
-2. Heroes that give "economical" advantages, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne).
-3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
 
 # Tree
 
@@ -55,10 +49,13 @@ graph TD;
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,nn mem
 
-
-
-
-
-
 ```
+
+## Classification
+
+There are three types, or "families" of heroes:
+1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
+2. Heroes that give "economical" advantages, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne).
+3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
+
 
