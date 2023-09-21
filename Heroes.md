@@ -2,7 +2,7 @@
 
 During the game, you can use your crypto-coins to hire men and women that had great influence on our modern information age. They give significant advantages in the game - in fact, you won't be able to survive the higher levels without their help.
 
-Heroes can be "bought" each time you start a new level in the game using the blue button.
+Heroes can be "bought" each time you start a new level in the game. Use the blue button to access the market place.
 
 If you think that another constellation of heroes will suit your strategy better, you can reset your heroes and get back the coins spent for them. _Up to version 1.19, this is free. However, this may change in future versions._
 
