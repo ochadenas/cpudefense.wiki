@@ -5,8 +5,8 @@ During the game, you can use your crypto-coins to hire men and women that had gr
 # Classification
 
 There are three types, or "families" of heroes:
-1. Heroes that have an effect on a specific kind of chip, such as Turing on SUB or Lovelace on SHR
-2. Heroes that have "economical" effects, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne)
+1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
+2. Heroes that give "economical" advantages, such as increasing the stating information (Hollerith) or reducing upgrade cost (Osborne).
 3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
 
 # Tree
