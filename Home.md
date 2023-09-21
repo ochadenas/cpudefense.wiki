@@ -2,7 +2,7 @@ Welcome to the ChipDefense wiki!
 
 # Game Play
 
-No content yet.
+* [Heroes and Heroines](Heroes)
 
 # Developer Documentation
 
