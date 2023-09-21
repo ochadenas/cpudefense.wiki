@@ -35,7 +35,7 @@ graph TD;
     mandelbrot(Mandelbrot<br>gain info on kill)
     knuth(Knuth<br>increase MEM speed)
     nn(<br>increase MEM range)
-    level(<br><em>stage 10 reached</em>)
+    level(<br><em>stage 14 reached</em>)
 
 
     turing--level 5-->wiener
