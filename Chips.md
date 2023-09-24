@@ -11,3 +11,30 @@ In addition, you may encounter these unwanted chips:
 
 * ADD (add)
 * SHL (shift left)
+
+```mermaid
+graph LR;
+    SUB
+    SHR
+    ACC
+    MEM
+    ADD
+    SHL
+
+
+    classDef general stroke:#79D5FF,stroke-width:4px;
+    classDef sub stroke:#07DD00,stroke-width:4px;
+    class SUB sub
+    classDef shr stroke:#649DF3,stroke-width:4px;
+    class SHR shr
+    classDef mem stroke:#774CC3,stroke-width:4px;
+    class MEM mem
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class ACC acc
+    classDef add stroke:#E6410F,stroke-width:4px;
+    class ADD add
+    classDef acc stroke:#BA0600,stroke-width:4px;
+    class SHL shl
+
+
+```
