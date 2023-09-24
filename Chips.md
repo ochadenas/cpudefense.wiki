@@ -13,7 +13,7 @@ In addition, you may encounter these unwanted chips:
 * SHL (shift left)
 
 ```mermaid
-graph LR;
+graph TD;
     SUB
     SHR
     ACC
@@ -33,7 +33,7 @@ graph LR;
     class ACC acc
     classDef add stroke:#E6410F,stroke-width:4px;
     class ADD add
-    classDef acc stroke:#BA0600,stroke-width:4px;
+    classDef shl stroke:#BA0600,stroke-width:4px;
     class SHL shl
 
 
