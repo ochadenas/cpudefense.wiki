@@ -4,15 +4,15 @@ Each chip can act on an attacker that is within its range, but only one at a tim
 
 The available chips are:
 
-* SUB (subtract)
-* SHR (shift right)
-* ACC (accumulator)
-* MEM (memory).
+* [SUB (subtract)](SUB)
+* [SHR (shift right)](SHR)
+* [ACC (accumulator)](ACC)
+* [MEM (memory)](MEM)
 
 In addition, you may encounter these unwanted chips:
 
-* ADD (add)
-* SHL (shift left)
+* [ADD (add)](ADD)
+* [SHL (shift left)](SHL)
 
 ```mermaid
 graph TD;
@@ -22,7 +22,6 @@ graph TD;
     MEM
     ADD
     SHL
-
 
     classDef general stroke:#79D5FF,stroke-width:4px;
     classDef sub stroke:#07DD00,stroke-width:4px;
@@ -37,6 +36,4 @@ graph TD;
     class ADD add
     classDef shl stroke:#BA0600,stroke-width:4px;
     class SHL shl
-
-
 ```
