@@ -24,11 +24,11 @@ Each upgrade of the SUB chip increases its number. A SUB 2 chip subtracts 2 from
 ```mermaid
 graph LR;
     none1( )
-    sub1(SUB 1)
+    sub1(SUB 2)
     sub2(SUB 2)
     none2( ) 
 
-    none1--10-->sub1--01-->sub2--gone-->none2
+    none1--11-->sub1--01-->sub2--gone-->none2
 
     classDef general stroke:#79D5FF,stroke-width:4px;
     classDef SUB stroke:#07DD00,stroke-width:4px;
