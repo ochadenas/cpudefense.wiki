@@ -8,6 +8,6 @@ In _Chip Defense_, each time a number is destroyed you gain information equal to
 
 Hexadecimal values have 4 bits per digit, because they can have values from 0 to F (15), which is 1111 in binary.
 
-_Note:_ Until 1999, the amount of 1024 B was called a _kilobyte_ (kB). For consistency with other SI units, the kilobyte's meaning was changed to 1 kB = 1000 B. To keep the former definition, the _kibibyte_ was invented, with 1 KiB = 1024 B.
+_Note: Until 1999, the amount of 1024 B was called a _kilobyte_ (kB). For consistency with other SI units, the kilobyte's meaning was changed to 1 kB = 1000 B. To keep the former definition, the _kibibyte_ was invented, with 1 KiB = 1024 B._
 
 
