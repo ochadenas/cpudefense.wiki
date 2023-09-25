@@ -1,5 +1,7 @@
 In **Chip Defense**, logical circuits (*chips*) are the basic defense against the attackers. They apply some kind of mathematical operation on the attacking numbers, hopefully reducing their strength or taking them out of play.
 
+Each chip can act on an attacker that is within its range, but only one at a time. The chips have a certain _recharge time_, before they can operate again. On the other hand, if they are fast enough, they can even hit the same attacker more than once. (Of course, this is not how actual computers work. Chip Defense is only a game.)
+
 The available chips are:
 
 * SUB (subtract)
