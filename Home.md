@@ -2,8 +2,9 @@ Welcome to the ChipDefense wiki!
 
 # Game Play
 
-* [Chips](Chips)
-* [Heroes and Heroines](Heroes)
+Your computer is being invaded by an evil virus! Rogue code fragments try to get through to the cpu. Your task is to protect it at all costs - otherwise the virus will erase your disk, empty the fridge, kill the cat, and dis your haircut on Facebook.
+
+Defend yourself by putting [chips](Chips) in the empty slots on the board. In the course of the game, you will be able to hire [heroes and heroines of the Information Age](Heroes) that will greatly help you with this task.
 
 # Developer Documentation
 
