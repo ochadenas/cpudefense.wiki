@@ -16,7 +16,7 @@ graph LR;
     class none1,none2 none
 ```
 
-As can be seen in the diagram, a value of 00 remains 00. The SHR chip is not able to take an attacker out, you will need a SUB chip to get rid of it.
+As can be seen in the diagram, a value of 00 remains 00. The SHR chip is not able to take an attacker out, you will need a [SUB](SUB) chip to get rid of it.
 
 The upgraded SHR chips shift by 2 or more bits:
 
