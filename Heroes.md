@@ -12,8 +12,8 @@ If you think that another constellation of heroes will suit your strategy better
 The diagram shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level.
 
 There are three types, or "families" of heroes:
-1. Heroes that enhance a specific kind of chip, such as Turing for SUB or Lovelace for SHR.
-2. Heroes that give "economical" advantages, such as increasing the starting information (Hollerith) or reducing upgrade cost (Osborne).
+1. Heroes that enhance a specific kind of chip, such as Turing for [SUB](SUB) or Lovelace for [SHR](SHR).
+2. Heroes that give "economical" advantages, such as increasing the starting [information](information) (Hollerith) or reducing upgrade cost (Osborne).
 3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
 
 
