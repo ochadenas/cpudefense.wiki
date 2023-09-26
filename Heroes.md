@@ -4,6 +4,10 @@ During the game, you can use your crypto-coins to hire men and women that had gr
 
 Heroes can be "bought" each time you start a new stage in the game. Use the blue button to access the market place.
 
+# Hiring and Upgrading
+
+To hire a hero costs one crypto-coin. Once hired, heroes can be upgraded to further increase their effect, for as many crypto-coins as the number of the current level.
+
 If you think that another constellation of heroes will suit your strategy better, you can reset your heroes and get back the coins spent for them. _Up to version 1.19, this is free. However, this may change in future versions._
 
 
@@ -34,14 +38,14 @@ graph TD;
     tramiel(Tramiel<br>increase refund)
     mandelbrot(Mandelbrot<br>gain info on kill)
     knuth(Knuth<br>increase MEM speed)
-    nn(<br>increase MEM range)
+    hopperHopper(<br>increase MEM range)
     level(<br><em>stage 14 reached</em>)
 
 
     turing--level 5-->wiener
     lovelace--level 5-->pascal
     lovelace--level 3-->cernettes--level 3-->zuse--level 3-->vaughan--level 3-->schneier
-    level-->knuth--level 5-->nn
+    level-->knuth--level 5-->hopper
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot
     
     classDef eco stroke:#FF8400,stroke-width:4px;
@@ -53,7 +57,7 @@ graph TD;
     classDef shr stroke:#649DF3,stroke-width:4px;
     class lovelace,pascal shr
     classDef mem stroke:#774CC3,stroke-width:4px;
-    class knuth,nn mem
+    class knuth,hopper mem
 
 ```
 
