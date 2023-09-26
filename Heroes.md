@@ -38,7 +38,7 @@ graph TD;
     tramiel(Tramiel<br>increase refund)
     mandelbrot(Mandelbrot<br>gain info on kill)
     knuth(Knuth<br>increase MEM speed)
-    hopperHopper(<br>increase MEM range)
+    hopper(Hopper<br>increase MEM range)
     level(<br><em>stage 14 reached</em>)
 
 
