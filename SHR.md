@@ -1,4 +1,4 @@
-The SHR ship shifts the whole number one digit to the right. The rightmost digit "falls off" and is discarded. At the same time, 0 is pushed in from the left.
+The SHR chip shifts the whole number one digit to the right. The rightmost digit "falls off" and is discarded. At the same time, 0 is pushed in from the left.
 
 ```mermaid
 graph LR;
