@@ -6,6 +6,8 @@ Your computer is being invaded by an evil virus! Rogue code fragments try to get
 
 Defend yourself by putting [chips](Chips) in the empty slots on the board. In the course of the game, you will be able to hire [heroes and heroines of the Information Age](Heroes) that will greatly help you with this task.
 
+If you are stuck, check out the [game strategy](Strategy) section.
+
 # Developer Documentation
 
 * [Creating new levels](LevelCreation)
