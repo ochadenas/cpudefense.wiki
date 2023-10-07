@@ -76,7 +76,7 @@ graph LR;
 
 # Examples
 
-## x0C and x06
+## x0E and x06
 
 
 |  | Hex | Binary | Decimal |
