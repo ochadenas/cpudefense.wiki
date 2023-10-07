@@ -65,7 +65,7 @@ graph LR;
     acc(ACC &)
     none3( ) 
 
-    none1--1101-->acc--0101-->none3
+    none1--1101-->acc--0100-->none3
     none2--0110-->acc
 
     classDef acc stroke:#FFEB3B,stroke-width:4px;
