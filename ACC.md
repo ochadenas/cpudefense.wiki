@@ -97,6 +97,13 @@ graph LR;
 | x3A v x43 | x7B | 0111 1011 | 123 |
 | x3A & x43 | x02 | 0000 0010 | 2 |
 
-# Remarks
+# Hints and remarks
 
-The operation is executed in the moment when the second attacker enters the chip. That means, if you upgrade the ACC chip while it is in activated state, the operation will already benefit from the upgrade.
+The main purpose of ACC is to reduce the attacker's frequency; in fact, it takes out one out of two attackers. On the downside, the resulting number may be stronger than before. At least in the basic variant.
+
+After the 2nd upgrade, in the **&** version, ACC massively reduces the strength of the attackers, making it a very strong chip. It has two drawbacks:
+- The base price of ACC goes up if there are already other chips of the same type, and
+- Cryptocoins are completey unaffected by ACC.
+
+
+Note that the operation is executed in the moment when the second attacker enters the chip. That means, if you upgrade the ACC chip while it is in activated state, the operation will already benefit from the upgrade.
