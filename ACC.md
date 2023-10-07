@@ -28,7 +28,7 @@ graph LR;
 
 After the first upgrade, the ACC performs a bitwise OR operation. The digits of the two numbers are compared bit-to-bit (starting from the right); if one the them is 1, then the resulting bit is 1.
 
-The result is never greater the sum of the two numbers. In the best case, it is equal to the lesser of the two.
+The result is never greater than the sum of the two numbers. In the best case, it is equal to the lesser of the two.
 
 The ACC chip shows the symbol **v** (from Latin *vel*, "or").
 
@@ -51,3 +51,25 @@ graph LR;
 
 ## Bitwise AND
 
+The second upgrade changes the ACC operation into bitwise AND operation. The resulting digit is 0 if any of the two input bits are 0.
+
+In the worst case, the result is equal to the lesser of the two numbers. In the best case, it is zero.
+
+The ACC chip shows the symbol **&**.
+
+
+```mermaid
+graph LR;
+    none1( )
+    none2( )
+    acc(ACC &)
+    none3( ) 
+
+    none1--1101-->acc--0101-->none3
+    none2--0110-->acc
+
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class acc acc
+    classDef none stroke:#07DD00,stroke-width:0px;
+    class none1,none2,none3 none
+```
