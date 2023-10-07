@@ -1,14 +1,12 @@
 # The Accumulator
 
-The ACC chip takes two numbers and combines them. That means, it swallows the first attacker, waits for a second one, and then performs its action. You will notice that the chip changes to an "activated" state. It doesn't matter whether the two numbers come in on the same path or through two different links
+The ACC chip takes two numbers and combines them. That means, it swallows the first attacker, waits for a second one, and then performs its action. You will notice that the chip changes to an "activated" state. It doesn't matter whether the two numbers come in on the same path or through two different links.
 
-Unlike other chips, the accumulator can only be upgraded twice. The operation performed depends on the upgrade:
+Unlike other chips, the accumulator can only be upgraded twice. The operation performed depends on the upgrade.
 
-* In its basic state, the ACC adds the two numbers.
+## Addition
 
-* After the first upgrade, it performs a bitwise OR operation.
-
-* After the second upgrade, it performs a bitwise AND operation.
+In its basic state, the ACC adds the two numbers, yielding the sum of the two input values. This is denoted by the symbol **+** in the ACC chip.
 
 ```mermaid
 graph LR;
@@ -20,8 +18,36 @@ graph LR;
     none1--1101-->acc--10011-->none3
     none2--0110-->acc
 
-    classDef acc stroke:#649DF3,stroke-width:4px;
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
     class acc acc
     classDef none stroke:#07DD00,stroke-width:0px;
     class none1,none2,none3 none
 ```
+
+## Bitwise OR
+
+After the first upgrade, the ACC performs a bitwise OR operation. The digits of the two numbers are compared bit-to-bit (starting from the right); if one the them is 1, then the resulting bit is 1.
+
+The result is never greater the sum of the two numbers. In the best case, it is equal to the lesser of the two.
+
+The ACC chip shows the symbol **v** (from Latin *vel*, "or").
+
+
+```mermaid
+graph LR;
+    none1( )
+    none2( )
+    acc(ACC v)
+    none3( ) 
+
+    none1--1101-->acc--1111-->none3
+    none2--0110-->acc
+
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class acc acc
+    classDef none stroke:#07DD00,stroke-width:0px;
+    class none1,none2,none3 none
+```
+
+## Bitwise AND
+
