@@ -77,6 +77,22 @@ graph LR;
 # Examples
 
 
+|  | Hex | Binary | Decimal |
+|---|---|---|---|
+|   | x2C | 0010 1100 | 44 |
+|   | x36 | 0011 0110 | 54 |
+| x2C + x36 | x62 | 0110 0010 | 98 |
+| x2C v x36 | x3E | 0011 1110 | 62 |
+| x2C & x36 | x24 | 0010 0100 | 36 |
+
+|  | Hex | Binary | Decimal |
+|---|---|---|---|
+|   | x3A | 0011 1010 | 58 |
+|   | x43 | 0100 0011 | 67 |
+| x3A + x43 | x7D | 0111 1101 | 125 |
+| x3A v x43 | x7B | 0111 1011 | 123 |
+| x3A & x43 | x02 | 0000 0010 | 2 |
+
 # Remarks
 
 The operation is executed in the moment when the second attacker enters the chip. That means, if you upgrade the ACC chip while it is in activated state, the operation will already benefit from the upgrade.
