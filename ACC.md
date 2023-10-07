@@ -73,3 +73,7 @@ graph LR;
     classDef none stroke:#07DD00,stroke-width:0px;
     class none1,none2,none3 none
 ```
+
+## NB
+
+The operation is executed in the moment when the second attacker enters the chip. That means, if you upgrade the ACC chip while it is in activated state, the operation will already benefit from the upgrade.
