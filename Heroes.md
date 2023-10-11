@@ -39,6 +39,7 @@ graph TD;
     mandelbrot(Mandelbrot<br>gain info on kill)
     knuth(Knuth<br>increase MEM speed)
     hopper(Hopper<br>increase MEM range)
+    meier(Meier<br>additional upgrades)
     level(<br><em>stage 14 reached</em>)
 
 
@@ -47,6 +48,7 @@ graph TD;
     lovelace--level 3-->cernettes--level 3-->zuse--level 3-->vaughan--level 3-->schneier
     level-->knuth--level 5-->hopper
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot
+    vaughan--level 5-->meier
     
     classDef eco stroke:#FF8400,stroke-width:4px;
     class hollerith,franke,mandelbrot,tramiel,osborne eco
@@ -58,6 +60,11 @@ graph TD;
     class lovelace,pascal shr
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,hopper mem
+    classDef meta stroke:#FF3138,stroke-width:4px;
+    class meier meta
+
+
+
 
 ```
 
