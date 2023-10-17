@@ -15,10 +15,12 @@ If you think that another constellation of heroes will suit your strategy better
 
 The diagram shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level.
 
-There are three types, or "families" of heroes:
+There are four types, or "families" of heroes:
 1. Heroes that enhance a specific kind of chip, such as Turing for [SUB](SUB) or Lovelace for [SHR](SHR).
 2. Heroes that give "economical" advantages, such as increasing the starting [information](information) (Hollerith) or reducing upgrade cost (Osborne).
-3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan) or granting additional lives (Zuse).
+3. Heroes that have general impact on the game, for example slowing attackers down (Vaughan).
+4. Heroes that influence the game play itself, such as granting additional lives (Zuse) or allowing for upgrading the other heroes even further (Meier).
+
 
 
 
@@ -45,15 +47,16 @@ graph TD;
 
     turing--level 5-->wiener
     lovelace--level 5-->pascal
-    lovelace--level 3-->cernettes--level 3-->zuse--level 3-->vaughan--level 3-->schneier
+    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier
     level-->knuth--level 5-->hopper
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot
-    vaughan--level 5-->meier
+    vaughan--level 3-->zuse--level 5-->meier
+
     
     classDef eco stroke:#FF8400,stroke-width:4px;
     class hollerith,franke,mandelbrot,tramiel,osborne eco
     classDef general stroke:#79D5FF,stroke-width:4px;
-    class cernettes,vaughan,schneier,zuse general
+    class cernettes,vaughan,schneier general
     classDef sub stroke:#07DD00,stroke-width:4px;
     class turing,wiener sub
     classDef shr stroke:#649DF3,stroke-width:4px;
@@ -61,7 +64,7 @@ graph TD;
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,hopper mem
     classDef meta stroke:#FF3138,stroke-width:4px;
-    class meier meta
+    class meier,zuse meta
 
 
 
