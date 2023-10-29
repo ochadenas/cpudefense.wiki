@@ -6,9 +6,9 @@ Heroes can be "bought" each time you start a new stage in the game. Use the blue
 
 # Hiring and Upgrading
 
-To hire a hero costs one crypto-coin. Once hired, heroes can be upgraded to further increase their effect for as many crypto-coins as the number of their current level. Long-tap on the hero's image to see details on effect, upgrade, and cost. _(implemented in version 1.20)_
+To hire a hero costs one crypto-coin. Once hired, heroes can be upgraded to further increase their effect for as many crypto-coins as the number of their current level. Long-tap on the hero's image to see details on effect, upgrade, and cost.
 
-If you think that another constellation of heroes will suit your strategy better, you can reset your heroes and get back the coins spent for them. _Up to version 1.20, this is free. However, this may change in future versions._
+If you think that another constellation of heroes will suit your strategy better, you can reset your heroes and get back the coins spent for them.
 
 
 # Tree
