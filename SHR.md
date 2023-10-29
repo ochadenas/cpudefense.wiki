@@ -40,7 +40,7 @@ graph LR;
 
 Shifting by one bit is equivalent to dividing by 2. Why?
 
-In our usual number system, multiplication by 10 is quite easy. 315 x 10 equals 3150, you just have to append 0. Similarily, dividing means cutting off the last digit: 315 / 10 is 31, when the remainder  is discarded. In binary representation, the base is not 10 but 2. So just append 0 to multiply by 2, and cut off the last digit to divide by 2. Depending on the digit shoved out, the remainder is either 1 or 0.
+In our usual (decimal) number system, multiplication by 10 is quite easy. 315 x 10 equals 3150, you just have to append 0. Similarily, dividing means cutting off the last digit: 315 / 10 is 31, if the remainder is discarded. In binary representation, the base is not 10 but 2. So just append 0 to multiply by 2, and cut off the last digit to divide by 2. Depending on the digit shoved out, the remainder is either 1 or 0.
 
 Example:
 | binary | decimal |
