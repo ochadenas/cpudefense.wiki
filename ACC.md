@@ -28,7 +28,7 @@ graph LR;
 
 After the first upgrade, the ACC performs a bitwise OR operation. The digits of the two numbers are compared bit-to-bit (starting from the right); if one of them is 1, then the resulting bit is 1.
 
-The result is never greater than the sum of the two numbers. In the best case, it is equal to the lesser of the two.
+The result is never greater than the sum of the two numbers. In the best case, it is equal to the greater of the two.
 
 The ACC chip shows the symbol **v** (from Latin *vel*, "or").
 
