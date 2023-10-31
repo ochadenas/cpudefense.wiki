@@ -12,7 +12,9 @@ The application uses the following keys in SharedPreferences:
 |  LASTSERIES | series of the last level played (1 - normal, 2 - turbo) |
 |  TURBO_AVAILABLE | whether series 2 ('turbo') is accessible or not. 'true' if the last level in normal mode has been played. | 
 | global | JSON-encoded string. Data that is not level-related. Such as global setting, but also the number of available coins. |
-| levels | JSON-encoded string. Data on each of the levels, such as coins gathered and available. |
+| levels | JSON-encoded string. Data on each of the normal levels, such as coins gathered and available. |
+| levels_series2 | same for the 'turbo' levels |
+| levels_endless | same for the endless levels |
 | upgrades | JSON-encoded string. Data on the heroes, i.e. which heroes are hired and to which upgrade |
 | thumbnail_xx, where xx is the level number | Encoded bitmap of a screenshot of the respective level |
 | state | JSON-encoded data on the current level. Used to restore the current game. |
