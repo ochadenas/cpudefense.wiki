@@ -2,7 +2,7 @@
 
 ## General
 
-The levels are defined in StageFactory.kt. 
+The levels are defined in StageCatalog.kt. 
 
 ## Commented Example
             22 ->  // number of the level. Must be in increasing order.
