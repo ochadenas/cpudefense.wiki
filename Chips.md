@@ -13,6 +13,7 @@ In addition, you may encounter these unwanted chips:
 
 * [ADD (add)](ADD)
 * [SHL (shift left)](SHL)
+* [NOP (no operation)](NOP)
 
 ```mermaid
 graph TD;
@@ -22,6 +23,7 @@ graph TD;
     MEM
     ADD
     SHL
+    NOP
 
     classDef general stroke:#79D5FF,stroke-width:4px;
     classDef sub stroke:#07DD00,stroke-width:4px;
@@ -35,5 +37,5 @@ graph TD;
     classDef add stroke:#E6410F,stroke-width:4px;
     class ADD add
     classDef shl stroke:#BA0600,stroke-width:4px;
-    class SHL shl
+    class SHL, NOP shl
 ```
