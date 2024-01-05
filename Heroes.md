@@ -65,7 +65,7 @@ graph TD;
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,hopper mem
     classDef meta stroke:#FF3138,stroke-width:4px;
-    class meier,zuse meta
+    class meier,zuse,kilby meta
 
 
 
