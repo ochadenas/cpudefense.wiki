@@ -1,13 +1,13 @@
-The NOP (no operation) chip does as its name says: Nothing.
+The NOP (no operation) chip does what its name says: Nothing.
 
 It is still undesired in the game, because it takes up one slot. Usually you want to get rid of it. 
 
-An "upgraded" NOP chip (i.e. NOP 2 or NOP 3) must be "bought" two resp. three times to be removed. Apart from that, it does not act differently than a simple NOP chip.
+An "upgraded" NOP chip (i.e. NOP 2 or NOP 3) must be "bought" two resp. three times to be removed. Apart from that, it does not act differently from a simple NOP chip.
 
 ```mermaid
 graph LR;
     none1( )
-    nop(NOP)
+    nop(NOP  )
     nop2(NOP 2)
     none2( ) 
 
