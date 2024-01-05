@@ -42,6 +42,7 @@ graph TD;
     knuth(Knuth<br>increase MEM speed)
     hopper(Hopper<br>increase MEM range)
     meier(Meier<br>additional upgrades)
+    kilby(Kilby<br>limit unwanted chips)
     level(<br><em>stage 14 reached</em>)
 
 
@@ -50,7 +51,7 @@ graph TD;
     lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier
     level-->knuth--level 5-->hopper
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot
-    vaughan--level 5-->zuse--level 3-->meier
+    vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
 
     
     classDef eco stroke:#FF8400,stroke-width:4px;
