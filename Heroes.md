@@ -13,7 +13,7 @@ If you think that another constellation of heroes will suit your strategy better
 
 # Tree
 
-The diagram shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level.
+The diagram shows the game's "tech tree". Each hero becomes available when the preceding hero has been upgraded to a certain level. In addition, all heroes become available in series 2 ("turbo" series).
 
 There are four types, or "families" of heroes:
 1. Heroes that enhance a specific kind of chip, such as Turing for [SUB](SUB) or Lovelace for [SHR](SHR).
