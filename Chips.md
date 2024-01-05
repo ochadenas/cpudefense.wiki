@@ -8,6 +8,7 @@ The available chips are:
 * [SHR (shift right)](SHR)
 * [ACC (accumulator)](ACC)
 * [MEM (memory)](MEM)
+* [CLK (clock)](CLK)
 
 In addition, you may encounter these unwanted chips:
 
@@ -21,6 +22,7 @@ graph TD;
     SHR
     ACC
     MEM
+    CLK
     ADD
     SHL
     NOP
@@ -38,4 +40,8 @@ graph TD;
     class ADD add
     classDef shl stroke:#BA0600,stroke-width:4px;
     class SHL shl
+    classDef clk stroke:#FF973B,stroke-width:4px;
+    class CLK clk
+    classDef nop stroke:#FAD7CD,stroke-width:4px;
+    class NOP nop
 ```
