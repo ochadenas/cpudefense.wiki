@@ -9,11 +9,11 @@ At least the first issue can be mended using CLK chips, but beware of the additi
 ```mermaid
 graph LR;
     none1( )
-    nop(MEM)
+    mem(MEM)
     none2( ) 
 
-    none1--1101-->mem--_gone_-->none2
+    none1--1101-->mem--gone-->none2
 
-    classDef mem stroke:#c0c0c0,stroke-width:4px;
+    classDef mem stroke:#774CC3,stroke-width:4px;
     class MEM mem
 ```
