@@ -4,7 +4,7 @@ This makes the MEM chip quite powerful, but there are two drawbacks:
 1. The MEM chip takes a long time before it can operate again.
 2. Wandering coins are completely immune to MEM chips.
 
-At least the first issue can be mended using CLK chips, but beware of the additional heat that this will generate.
+At least the first issue can be mended using [CLK](CLK) chips, but beware of the additional heat that this will generate.
 
 ```mermaid
 graph LR;
@@ -15,5 +15,5 @@ graph LR;
     none1--1101-->mem--gone-->none2
 
     classDef mem stroke:#774CC3,stroke-width:4px;
-    class MEM mem
+    class mem mem
 ```
