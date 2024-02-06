@@ -3,7 +3,7 @@ Welcome to the
 
 ## Game Play
 
-Your computer is being invaded by an evil virus! [Rogue code fragments](Attackers) try to get through to the cpu. Your task is to protect it at all costs - otherwise the virus will erase your disk, empty the fridge, kill the cat, and dis your haircut on Facebook.
+Your computer is being invaded by an evil virus! [Rogue code fragments](Attackers) try to get through to the cpu. Your task is to protect it at all costs - otherwise the virus will erase your disk, empty the fridge, kill the cat, and publish your private photos on the Internet.
 
 Defend yourself by putting [chips](Chips) in the empty slots on the board. The idea and challenge of the game is to find out how to place the right chips in the right places in a tactically clever way.
 
