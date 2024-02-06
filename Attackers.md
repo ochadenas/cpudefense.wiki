@@ -38,7 +38,7 @@ In this game, hexadecimal values are denoted by the prefix "x" and a yellowish c
 The table below shows the first numbers in decimal, binary, and hexadecimal representation.
 
 decimal | binary | hexadecimal 
->>>|>>>|>>>
+--:| --: | --: |
 0 | 0 | x00
 1 | 1 | x01
 2 | 10 | x02
