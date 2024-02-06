@@ -6,11 +6,7 @@ The "attackers" in this game are just numbers. The higher the number, the strong
 
 You can "kill" the attacker by reducing their number below 0, using a [SUB](SUB) chip. Other possibilities to weaken or take out attackers are [SHL](SHL) chips (dividing the number by 2), [MEM](MEM) chips (removing the attacker completely), or [ACC](ACC) chips (swallowing one out of two).
 
-## Hitting Attackers
-
-If the player taps on an attacker, its number gets inverted. That means that in its binary representation (see below), each bit is swapped by its opposite: 1 becomes 0, and 0 becomes 1.
-
-This does not remove the attacker, and it does not even necessarily weaken it. In fact, if the first (left-most) bit is 1, then it gets replaced by 0, and the resulting number is smaller. However, if the first bit is 0, then turning it into 1 will make the attacker stronger, so avoid doing this.
+You may also [tap](Tapping) on an attacker, trying to reduce its strength.
 
 ## Crypto-Coins
 
