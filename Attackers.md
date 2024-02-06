@@ -2,7 +2,7 @@
 
 ## Normal Code Fragments
 
-The "attackers" in this game are just numbers. The higher the number, the stronger the attacker. But beware: Any attacker that reaches the CPU does take on of the lives, regardless of its number. Even a value of 0 will cost a life.
+The "attackers" in this game are just numbers. The higher the number, the stronger the attacker. But beware: Any attacker that reaches the CPU does take one of the lives, regardless of its number. Even a value of 0 will cost a life.
 
 You can "kill" the attacker by reducing their number below 0, using a [SUB](SUB) chip. Other possibilities to weaken or take out attackers are [SHL](SHL) chips (dividing the number by 2), [MEM](MEM) chips (removing the attacker completely), or [ACC](ACC) chips (swallowing one out of two).
 
@@ -38,7 +38,7 @@ In this game, hexadecimal values are denoted by the prefix "x" and a yellowish c
 The table below shows the first numbers in decimal, binary, and hexadecimal representation.
 
 decimal | binary | hexadecimal 
----|---|---
+---|>---|---
 0 | 0 | x00
 1 | 1 | x01
 2 | 10 | x02
