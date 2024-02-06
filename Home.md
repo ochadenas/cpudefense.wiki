@@ -1,5 +1,7 @@
 Welcome to the
-# ChipDefense wiki!
+# ChipDefense Wiki
+
+## Game Play
 
 Your computer is being invaded by an evil virus! Rogue code fragments try to get through to the cpu. Your task is to protect it at all costs - otherwise the virus will erase your disk, empty the fridge, kill the cat, and dis your haircut on Facebook.
 
