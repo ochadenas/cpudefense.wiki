@@ -6,7 +6,7 @@ If a number becomes smaller or greater by this operation depends on the leftmost
 - If a number starts with '1', inverting will make it smaller.
 - If a number starts with '0', inverting will make it bigger.
 
-Even if the values are shown in hexadecimal, inverting works on their binary representation. (Imagine that they are converted into binary, inverted, and then transformed back into hex.) This means that numbers become smaller through inverting *if* their first digit is in the range from 8 to F. Similarly, numbers whose first digit is from 0 to 7 will get greater.
+Even if the values are shown in [hexadecimal](Attackers), inverting works on their binary representation. (Imagine that they are converted into binary, inverted, and then transformed back into hex.) This means that numbers become smaller through inverting *if* their first digit is in the range from 8 to F. Similarly, numbers whose first digit is from 0 to 7 will get greater.
 
 Inverting is a symmetric operation. If you invert the same number twice you will get the original number.
 
