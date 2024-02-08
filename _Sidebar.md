@@ -5,3 +5,7 @@
 * [Heroes](Heroes)
 * [Chips](Chips)
 * Concepts
+
+---
+
+### Developer documentation
