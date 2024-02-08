@@ -1,6 +1,6 @@
 # Chip Defense
 
-* Strategy
+* [Strategy](Strategy)
 * [Attackers](Attackers)
 * [Heroes](Heroes)
 * [Chips](Chips)
