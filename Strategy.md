@@ -67,7 +67,45 @@ graph LR;
     class NOP nop
 ```
 
+MEM chips are even slower, but in combination with ACC they can be really powerful.
+ 
+```mermaid
+graph LR;
+    none1(   )
+    acc1(ACC)
+    acc2(ACC)
+    acc3(ACC)
+    mem(MEM)
+    none2(   )
 
+    none1-->acc1-->acc2-->acc3-->mem-->none2
+
+    classDef general stroke:#79D5FF,stroke-width:4px;
+    classDef sub stroke:#07DD00,stroke-width:4px;
+    class sub1 sub
+    classDef shr stroke:#649DF3,stroke-width:4px;
+    class SHR,shr1,shr2 shr
+    classDef mem stroke:#774CC3,stroke-width:4px;
+    class MEM,mem mem
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class ACC,acc1,acc2,acc3 acc
+    classDef add stroke:#E6410F,stroke-width:4px;
+    class ADD add
+    classDef shl stroke:#BA0600,stroke-width:4px;
+    class SHL shl
+    classDef clk stroke:#FF973B,stroke-width:4px;
+    class CLK clk
+    classDef nop stroke:#FAD7CD,stroke-width:4px;
+    class NOP nop
+```
+
+In this setting, you don't even have to bother about upgrading the ACCs, because the MEM chip will take out any attacker. This setting would be quite invincible if it weren't for the occasional coin that of course will pass completely unimpressed.
+
+## Selling chips
+
+It is often useful to change your chip setup during a level. This can be achieved by selling chips and re-using their slots.
+
+In that way, you can cope with the first waves. As attackers get stronger, you will also have more information available to spend on chips, so you may sell some chips and use a different configuration.
 
 # Level walkthrough
 
