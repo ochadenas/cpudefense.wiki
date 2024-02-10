@@ -2,11 +2,16 @@
 
 [Main Page](Home)
 
+### Game Play
+
 * [Strategy](Strategy)
 * [Attackers](Attackers)
 * [Heroes](Heroes)
 * [Chips](Chips)
-* Concepts
+
+### Concepts
+* [Binary](Attackers#binary-representation) and [hexadecimal](Attackers#hexadecimal-representation)
+* [Information](Information)
 
 ---
 
