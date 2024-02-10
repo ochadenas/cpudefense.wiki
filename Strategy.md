@@ -2,7 +2,7 @@
 
 ## Some basic techniques
 
-A very effective approach is to place several SHR chips to reduce the attackers' strength, and then use a SUB chip to take them out.
+A very effective approach is to place several [SHR](SHR) chips to reduce the attackers' strength, and then use a [SUB](SUB) chip to take them out.
 
 ```mermaid
 graph LR;
@@ -35,7 +35,7 @@ graph LR;
 
 Some hints:
 * Upgrade SUB 1 to SUB 2 first. This has the same effect (more or less) as adding an SHR chip, but is cheaper.
-* The drawback is that SHR chips are not very fast. This makes the setting fail if there are really lots of attackers. You can reduce their frequency by ACC chips, or use CLK, or hire an appropriate hero.
+* The drawback is that SHR chips are not very fast. This makes the setting fail if there are really lots of attackers. You can reduce their frequency by ACC chips, or use [CLK](CLK), or hire an appropriate hero.
 * At the beginning of a level, it is often better to place a SUB chip directly behind the entry point, just to have some cash coming in.
 
 ```mermaid
@@ -67,7 +67,7 @@ graph LR;
     class NOP nop
 ```
 
-MEM chips are even slower, but in combination with ACC they can be really powerful.
+[MEM](MEM) chips are even slower, but in combination with [ACC](ACC) they can be really powerful.
  
 ```mermaid
 graph LR;
