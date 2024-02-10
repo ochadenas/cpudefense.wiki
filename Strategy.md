@@ -1,6 +1,71 @@
 # Overall Game Strategy
 
-Hints on chip types: _coming soon_
+## Hints on chip types
+
+A very effective approach is to place several SHR chips to reduce the attackers' strength, and then use a SUB chip to take them out.
+
+```mermaid
+graph LR;
+    none1(   )
+    sub1(SUB)
+    shr1(SHR)
+    shr2(SHR)
+    none2(   )
+
+    none1-->shr1-->shr2-->sub1-->none2
+
+    classDef general stroke:#79D5FF,stroke-width:4px;
+    classDef sub stroke:#07DD00,stroke-width:4px;
+    class sub1 sub
+    classDef shr stroke:#649DF3,stroke-width:4px;
+    class SHR,shr1,shr2 shr
+    classDef mem stroke:#774CC3,stroke-width:4px;
+    class MEM mem
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class ACC acc
+    classDef add stroke:#E6410F,stroke-width:4px;
+    class ADD add
+    classDef shl stroke:#BA0600,stroke-width:4px;
+    class SHL shl
+    classDef clk stroke:#FF973B,stroke-width:4px;
+    class CLK clk
+    classDef nop stroke:#FAD7CD,stroke-width:4px;
+    class NOP nop
+```
+
+Some hints:
+* Upgrade SUB 1 to SUB 2 first. This has the same effect (more or less) as adding an SHR chip, but is cheaper.
+
+
+
+```mermaid
+graph LR;
+    none1(   )
+    sub1(SUB)
+    none2(   )
+    none3(   )
+    none4(   ) 
+
+    none1-->shr1-->shr2-->sub1-->none4
+
+    classDef general stroke:#79D5FF,stroke-width:4px;
+    classDef sub stroke:#07DD00,stroke-width:4px;
+    class sub1 sub
+    classDef shr stroke:#649DF3,stroke-width:4px;
+    class SHR shr
+    classDef mem stroke:#774CC3,stroke-width:4px;
+    class MEM mem
+    classDef acc stroke:#FFEB3B,stroke-width:4px;
+    class ACC acc
+    classDef add stroke:#E6410F,stroke-width:4px;
+    class ADD add
+    classDef shl stroke:#BA0600,stroke-width:4px;
+    class SHL shl
+    classDef clk stroke:#FF973B,stroke-width:4px;
+    class CLK clk
+    classDef nop stroke:#FAD7CD,stroke-width:4px;
+    class NOP nop
+```
 
 # Level walkthrough
 
