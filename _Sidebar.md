@@ -10,7 +10,7 @@
 * [Chips](Chips)
 
 ### Concepts
-* [Binary](Attackers#binary-representation) and [hexadecimal](Attackers#hexadecimal-representation)
+* [Binary](Attackers#binary-representation) and [hexadecimal](Attackers#hexadecimal-representation) numbers
 * [Information](Information)
 
 ---
