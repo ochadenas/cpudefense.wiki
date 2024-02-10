@@ -99,7 +99,8 @@ graph LR;
     class NOP nop
 ```
 
-In this setting, you don't even have to bother about upgrading the ACCs, because the MEM chip will take out any attacker. This setting would be quite invincible if it weren't for the occasional coin that of course will pass completely unimpressed.
+* Here you don't even have to bother about upgrading the ACCs, because the MEM chip will take out any attacker anyway. 
+* This setting would be quite invincible if it weren't for the occasional coin that of course will pass completely unimpressed.
 
 ## Selling chips
 
