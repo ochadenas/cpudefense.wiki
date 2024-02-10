@@ -1,5 +1,7 @@
 # Chip Defense
 
+* [Home](Home)
+
 * [Strategy](Strategy)
 * [Attackers](Attackers)
 * [Heroes](Heroes)
