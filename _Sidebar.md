@@ -1,6 +1,6 @@
 # Chip Defense
 
-* [Home](Home)
+[Main Page](Home)
 
 * [Strategy](Strategy)
 * [Attackers](Attackers)
