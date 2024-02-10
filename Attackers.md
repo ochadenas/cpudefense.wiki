@@ -21,7 +21,7 @@ However, there are a few important differences:
 
 ## Binary Representation
 
-The attackers' strength is shown as number in the binary system. In binary, the only digits are 0 and 1. Their position determines the value of the digit: Just as in our decimal system, the digits count 1, 10, 100, and so on, in binary, they count 1, 2, 4, 8, 16, etc. Instead of powers of 10, powers of 2 are used as base.
+The attackers' strength is shown as number in the binary system. In binary, the only digits are 0 and 1. Their position determines the value of the digit: Just as in our decimal system the digits count 1, 10, 100, and so on, in binary, they count 1, 2, 4, 8, 16, etc. Instead of powers of 10, powers of 2 are used as base.
 
 A binary digit is called a _bit_. It is at the same time a unit of [information](Information).
 
