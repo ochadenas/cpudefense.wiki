@@ -1,6 +1,6 @@
 # Overall Game Strategy
 
-## Hints on chip types
+## Some basic techniques
 
 A very effective approach is to place several SHR chips to reduce the attackers' strength, and then use a SUB chip to take them out.
 
@@ -35,7 +35,8 @@ graph LR;
 
 Some hints:
 * Upgrade SUB 1 to SUB 2 first. This has the same effect (more or less) as adding an SHR chip, but is cheaper.
-* It is often better to place a SUB chip directly behind the entry point, just to have some cash coming in at the beginning.
+* The drawback is that SHR chips are not very fast. This makes the setting fail if there are really lots of attackers. You can reduce their frequency by ACC chips, or use CLK, or hire an appropriate hero.
+* At the beginning of a level, it is often better to place a SUB chip directly behind the entry point, just to have some cash coming in.
 
 ```mermaid
 graph LR;
@@ -65,6 +66,8 @@ graph LR;
     classDef nop stroke:#FAD7CD,stroke-width:4px;
     class NOP nop
 ```
+
+
 
 # Level walkthrough
 
