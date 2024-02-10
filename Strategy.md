@@ -35,8 +35,7 @@ graph LR;
 
 Some hints:
 * Upgrade SUB 1 to SUB 2 first. This has the same effect (more or less) as adding an SHR chip, but is cheaper.
-
-
+* It is often better to place a SUB chip directly behind the entry point, just to have some cash coming in at the beginning.
 
 ```mermaid
 graph LR;
@@ -46,7 +45,7 @@ graph LR;
     none3(   )
     none4(   ) 
 
-    none1-->shr1-->shr2-->sub1-->none4
+    none1-->sub1-->none2-->none3-->none4
 
     classDef general stroke:#79D5FF,stroke-width:4px;
     classDef sub stroke:#07DD00,stroke-width:4px;
