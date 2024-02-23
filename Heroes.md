@@ -53,7 +53,7 @@ graph TD;
     level-->knuth--level 5-->hopper
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
-    knuth-->level 3-->chappe
+    knuth--level 3-->chappe
 
     
     classDef eco stroke:#FF8400,stroke-width:4px;
@@ -70,10 +70,5 @@ graph TD;
     class meier,zuse,kilby meta
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
-
-
-
-
-
 ```
 
