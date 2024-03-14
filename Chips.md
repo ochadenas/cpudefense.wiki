@@ -15,6 +15,8 @@ In addition, you may encounter these unwanted chips:
 * [ADD (add)](ADD)
 * [SHL (shift left)](SHL)
 * [NOP (no operation)](NOP)
+* [SPLT (split)](SPLT)
+* [DUP (duplicate)](DUP)
 
 ```mermaid
 graph TD;
@@ -45,3 +47,5 @@ graph TD;
     classDef nop stroke:#FAD7CD,stroke-width:4px;
     class NOP nop
 ```
+
+Chips can be upgraded to become more powerful. For example, the SUB 2 chip subtracts two from the attacker, the SHR 2 chip shifts right by two, a CLK 2 ticks faster, and the upgraded ACC chip performs a different operation. Buying and upgrading requires information according to the [table of cost of chips and upgrades](Cost of Chips and Upgrades).
