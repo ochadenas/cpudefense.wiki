@@ -1,3 +1,4 @@
+As of version 3.30, may be changed in future versions.
 
 level | SUB | SHR | MEM | CLK | 1. ACC | 2. ACC | 3. ACC | 4. ACC
 -- | -- | -- | -- | -- | -- | -- | -- | --
