@@ -7,3 +7,6 @@ level | SUB | SHR | MEM | CLK | 1. ACC | 2. ACC | 3. ACC | 4. ACC
 3 | 30 | 60 |   | 120 | 37 | 40 | 67 | 138
 4 | 75 | 150 |   | 300 |   |   |   |  
 5 | 187 | 375 |   | 750 |   |   |   |  
+
+
+Having the [hero](heroes) Jack Tramiel reduces the price by a 5% per recruiting level.
