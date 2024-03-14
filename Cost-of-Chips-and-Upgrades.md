@@ -1,4 +1,3 @@
-# Cost of Chips and Upgrades
 
 level | SUB | SHR | MEM | CLK | 1. ACC | 2. ACC | 3. ACC | 4. ACC
 -- | -- | -- | -- | -- | -- | -- | -- | --
