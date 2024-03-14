@@ -7,6 +7,8 @@ This makes the MEM chip quite powerful, but there are tree drawbacks:
 
 At least the second issue can be mended using [CLK](CLK) chips, but beware of the additional heat that this will generate.
 
+Once an attacker has been saved in the MEM chip, it is occupied. This is indicated by a thick line around the chip. An occupied MEM chip does not store any new attackers. The MEM chip must be reactivated manually by tapping it (this _clears the memory_). The recharge time starts after tapping.
+
 ```mermaid
 graph LR;
     none1( )
