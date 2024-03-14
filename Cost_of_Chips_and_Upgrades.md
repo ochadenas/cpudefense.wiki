@@ -9,4 +9,4 @@ level | SUB | SHR | MEM | CLK | 1. ACC | 2. ACC | 3. ACC | 4. ACC
 5 | 187 | 375 |   | 750 |   |   |   |  
 
 
-Having the [hero](heroes) Adam Osborne reduces the price by a 5% per recruiting level.
+Having the [hero](heroes) _Adam Osborne_ reduces the price by a 5% per recruiting level.
