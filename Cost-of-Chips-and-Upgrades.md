@@ -8,5 +8,10 @@ level | SUB | SHR | MEM | CLK | 1. ACC | 2. ACC | 3. ACC | 4. ACC
 4 | 75 | 150 |   | 300 |   |   |   |  
 5 | 187 | 375 |   | 750 |   |   |   |  
 
+## Upgrade cost
 
-Having the [hero](heroes) _Adam Osborne_ reduces the upgrade price by 5% per recruiting level.
+Each upgrade to the next level costs (sum of the upgrades so far) * 150%. Having the [hero](heroes) _Adam Osborne_ reduces the upgrade price by 5% per recruiting level.
+
+## ACC cost
+
+ACC chip cost depend on how many there are already. The additional cost is (ACC count)³. 
