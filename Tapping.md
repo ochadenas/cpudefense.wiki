@@ -20,8 +20,9 @@ Inverting is a symmetric operation. If you invert the same number twice you will
 | xDE (222 decimal) | x21 (33 decimal) |
 
 # Tapping chips
-If chips are tapped, the upgrade menu opens.
-Some chips also trigger an additional action when they are tapped. As of version 3.30, this is only the MEM chip. This may be changed in future versions.
+Tapping a chip opens the upgrade menu. Some chips may trigger an additional action when they are tapped.
 
 ## MEM chips
+MEM chips have no upgrades (as of version 3.30).
+
 MEM chips must be tapped to clear their memory. After this, the recharging time begins.
