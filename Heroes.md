@@ -45,13 +45,14 @@ graph TD;
     meier(Meier<br>additional upgrades)
     kilby(Kilby<br>limit unwanted chips)
     hamilton(Hamilton<br>reduce removal cost)
+    leibniz(Leibniz<br>enable MEM upgrade)
     level(<br>stage 14 reached)
 
 
     turing--level 5-->wiener
     lovelace--level 5-->pascal
     lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier
-    level-->knuth--level 5-->hopper
+    level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
     knuth--level 3-->chappe
@@ -66,7 +67,7 @@ graph TD;
     classDef shr stroke:#649DF3,stroke-width:4px;
     class lovelace,pascal shr
     classDef mem stroke:#774CC3,stroke-width:4px;
-    class knuth,hopper mem
+    class knuth,hopper,leibniz mem
     classDef meta stroke:#FF3138,stroke-width:4px;
     class meier,zuse,kilby meta
     classDef clk stroke:#FF973B,stroke-width:4px;
