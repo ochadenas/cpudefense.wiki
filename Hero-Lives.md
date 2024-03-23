@@ -1,6 +1,6 @@
 ## When did our heroes and heroines live? 
 
-### Chronological table of the game's personalitites
+### Chronological table of the game's personalities
 
 
 Name|Birth|Death
