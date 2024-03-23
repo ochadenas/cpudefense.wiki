@@ -74,3 +74,4 @@ graph TD;
     class chappe clk
 ```
 
+See also the page on the [lives of the heroes](Hero-Lives).
