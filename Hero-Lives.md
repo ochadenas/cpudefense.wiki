@@ -7,7 +7,9 @@ Name|Birth|Death
 ---|---|---
 Blaise Pascal | 1623 | 1662
 Gottfried Wilhelm Leibniz | 1646 | 1716
+Alessandro Volta | 1745 | 1827
 Claude Chappe | 1763 | 1805
+Georg Ohm | 1789 | 1854
 Ada Lovelace | 1815 | 1852
 Herman Hollerith | 1860 | 1929
 Norbert Wiener | 1894 | 1964
