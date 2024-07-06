@@ -46,7 +46,10 @@ graph TD;
     kilby(Kilby<br>limit unwanted chips)
     hamilton(Hamilton<br>reduce removal cost)
     leibniz(Leibniz<br>enable MEM upgrade)
+    ohm(Ohm<br>increase resistance)
+    volta(Volta<br>increase R duration)
     level(<br>stage 14 reached)
+    level32(<br>stage 32 reached)
 
 
     turing--level 5-->wiener
@@ -56,6 +59,7 @@ graph TD;
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
     knuth--level 3-->chappe
+    level32-->ohm--level 3-->volta
 
     
     classDef eco stroke:#FF8400,stroke-width:4px;
@@ -72,6 +76,8 @@ graph TD;
     class meier,zuse,kilby meta
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
+    classDef res stroke:#F0F0F0,stroke-width:4px;
+    class ohm volta clk
 ```
 
 See also the page on the [lives of the heroes](Hero-Lives).
