@@ -59,7 +59,7 @@ graph TD;
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
     knuth--level 3-->chappe
-    level32-->ohm--level 3-->volta
+    level-->level32-->ohm--level 3-->volta
 
     
     classDef eco stroke:#FF8400,stroke-width:4px;
