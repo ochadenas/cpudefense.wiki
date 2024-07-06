@@ -77,7 +77,7 @@ graph TD;
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
     classDef res stroke:#F0F0F0,stroke-width:4px;
-    class ohm volta clk
+    class ohm volta res
 ```
 
 See also the page on the [lives of the heroes](Hero-Lives).
