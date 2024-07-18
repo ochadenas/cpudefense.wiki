@@ -1,8 +1,14 @@
 # Resistors
 
+Unlike the other chips that are logical components, a **resistor** is a passive electrical element that is used in classical, analogue circuits as well. It has a broad range of applications.
+
+From a physicist's point of view, a resistor converts some amount of electrical power into thermal energy. The amount of dissipated heat is given by W = I²R.
+
+For an electrical engineer, a resistor either reduces voltage or electric current: 
+* If the current is fixed (when used in a series circuit), the resistor reduces the voltage by U = RI. 
+* If the voltage is fixed (when used in a parallel circuit), the resistor "deviates" some of the current, effectively reducing the current through the parallel branch by by I = U/R.
+
 In this game, a resistor slows down attacking code fragments. (This is, of course, very far-fetched and does not represent what really happens in electrcal circuits.) The higher the resistance, the more the attackers get slowed down.
 
-The basic resistor has a value of 10 Ω, and each upgrade adds another 10 Ω. The appropriate hero (Georg Ohm) increases these values. Unlike the other chips, resistors values are shown by a colour code. An explication of the colour codes can be found on wikipedia, e.g. [here](https://fr.wikipedia.org/wiki/R%C3%A9sistance_(composant)#Rep%C3%A9rage_et_valeurs_normalis%C3%A9es) or [here](https://de.wikipedia.org/wiki/Widerstand_(Bauelement)#Farbkodierung_auf_Widerst%C3%A4nden). "Our" resistors have three rings:
-* 1st ring
-* 2nd ring
-* last ring (multiplier)
+The basic resistor has a value of 10 Ω, and each upgrade adds another 10 Ω. The appropriate hero (Georg Ohm) increases these values. Unlike the other chips, resistors values are shown by a colour code. An explication of the colour codes can be found on wikipedia, e.g. [here](https://fr.wikipedia.org/wiki/R%C3%A9sistance_(composant)#Rep%C3%A9rage_et_valeurs_normalis%C3%A9es) or [here](https://de.wikipedia.org/wiki/Widerstand_(Bauelement)#Farbkodierung_auf_Widerst%C3%A4nden). "Our" resistors have three rings, from left to right: 1st ring, 2nd ring, and last ring (multiplier).
+
