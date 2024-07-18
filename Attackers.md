@@ -27,7 +27,7 @@ A binary digit is called a _bit_. It is at the same time a unit of [information]
 
 ## Hexadecimal Representation
 
-Bigger numbers can get very long in binary representation. To increase readability, the convention is to write them in groups of 4 bits and use only one symbol for these 4 bits. As 4 bits can have values from 0 to 15, one needs 16 different digits. This means that the base of the numbering system is 16, and in a mixture of Latin and Greek it is called the "hexadecimal system" (from Greek "hex" = six and Latin "deci" = ten). Usually the numbers 0 to 9 plus the letters A to F are used for the 16 different values of a digit.
+Bigger numbers can get very long in binary representation. To increase readability, the convention is to write them in groups of 4 bits and use only one symbol for these 4 bits. As 4 bits can have values from 0 to 15, one needs 16 different digits. This means that the base of the numbering system is 16, and in a mixture of Latin and Greek it is called the "hexadecimal system" (from Greek "hexa" (ἑξα) = six and Latin "deci" = ten). Usually the numbers 0 to 9 plus the letters A to F are used for the 16 different values of a digit.
 
 In this game, hexadecimal values are denoted by the prefix "x" and a yellowish color. Binary numbers are white and have no prefix.
 
