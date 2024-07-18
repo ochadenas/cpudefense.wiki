@@ -9,6 +9,7 @@ The available chips are:
 * [ACC (accumulator)](ACC)
 * [MEM (memory)](MEM)
 * [CLK (clock)](CLK)
+* [R (resistor)](RES)
 
 In addition, you may encounter these unwanted chips:
 
