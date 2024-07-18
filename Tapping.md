@@ -2,7 +2,7 @@
 
 If you tap on a number, its value gets inverted bit-wise. Each 1 turns into 0, and each 0 into 1. 
 
-If a number becomes smaller or greater by this operation depends on the leftmost (or "most significant") digit only: 
+Whether a number becomes smaller or greater by this operation depends on the leftmost (or "most significant") digit only: 
 - If a number starts with '1', inverting will make it smaller.
 - If a number starts with '0', inverting will make it bigger.
 
