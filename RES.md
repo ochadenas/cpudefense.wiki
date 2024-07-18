@@ -6,7 +6,7 @@ From a physicist's point of view, a resistor converts some amount of electrical 
 
 For an electrical engineer, a resistor reduces either voltage or current (amperage): 
 * If the current is fixed (when used in a series circuit), the resistor reduces the voltage by U = RI. 
-* If the voltage is fixed (when used in a parallel circuit), the resistor "deviates" some of the current, effectively reducing the current through the parallel branch by by I = U/R.
+* If the voltage is fixed (when used in a parallel circuit), the resistor "deviates" some of the current, effectively reducing the current through the parallel branch by I = U/R.
 
 Resistors can for example be used as protection against short-circuitting, for voltage stabilization, or to adjust frequencies. 
 
