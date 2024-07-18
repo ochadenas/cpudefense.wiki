@@ -4,7 +4,7 @@ Unlike the other chips that are logical components, a **resistor** is a passive 
 
 From a physicist's point of view, a resistor converts some amount of electrical power into thermal energy. The amount of dissipated heat is given by W = I²R.
 
-For an electrical engineer, a resistor reduces either voltage or electric current: 
+For an electrical engineer, a resistor reduces either voltage or current (amperage): 
 * If the current is fixed (when used in a series circuit), the resistor reduces the voltage by U = RI. 
 * If the voltage is fixed (when used in a parallel circuit), the resistor "deviates" some of the current, effectively reducing the current through the parallel branch by by I = U/R.
 
