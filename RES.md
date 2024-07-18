@@ -7,6 +7,7 @@ From a physicist's point of view, a resistor converts some amount of electrical 
 For an electrical engineer, a resistor reduces either voltage or electric current: 
 * If the current is fixed (when used in a series circuit), the resistor reduces the voltage by U = RI. 
 * If the voltage is fixed (when used in a parallel circuit), the resistor "deviates" some of the current, effectively reducing the current through the parallel branch by by I = U/R.
+
 Resistors can for example be used as protection against short-circuitting, for voltage stabilization, or to adjust frequencies. 
 
 In this game, a resistor slows down attacking code fragments. (This is, of course, very far-fetched and does not represent what really happens in electrcal circuits.) The higher the resistance, the more the attackers get slowed down.
