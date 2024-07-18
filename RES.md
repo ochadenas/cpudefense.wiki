@@ -1,6 +1,6 @@
 # Resistors
 
-Unlike the other chips that are logical components, a **resistor** is a passive electrical element that is used in classical, analogue circuits as well. It has a broad range of applications.
+Unlike the other [chips](Chips) that are logical components, a **[resistor](https://en.wikipedia.org/wiki/Resistor)** is a passive electrical element that is used in classical, analogue circuits as well. It has a broad range of applications.
 
 From a physicist's point of view, a resistor converts some amount of electrical power into thermal energy. The amount of dissipated heat is given by W = I²R.
 
