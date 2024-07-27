@@ -11,6 +11,7 @@ Alessandro Volta | 1745 | 1827
 Claude Chappe | 1763 | 1805
 Georg Ohm | 1789 | 1854
 Ada Lovelace | 1815 | 1852
+George Boole | 1815 | 1864 
 Herman Hollerith | 1860 | 1929
 Norbert Wiener | 1894 | 1964
 Grace Hopper | 1906 | 1992
