@@ -35,6 +35,7 @@ graph TD;
     zuse(Zuse<br>increase lives)
     vaughan(Vaughan<br>decrease attacker speed)
     schneier(Schneier<br>decrease attacker strength)
+    shannon(Shannon<br>decrease coin strength)
     hollerith(Hollerith<br>increase starting info)
     franke(Franke<br>gain info over time)
     tramiel(Tramiel<br>increase refund)
@@ -54,7 +55,7 @@ graph TD;
 
     turing--level 5-->wiener
     lovelace--level 5-->pascal
-    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier
+    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->shannon
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
@@ -65,7 +66,7 @@ graph TD;
     classDef eco stroke:#FF8400,stroke-width:4px;
     class hollerith,franke,mandelbrot,tramiel,osborne,hamilton eco
     classDef general stroke:#79D5FF,stroke-width:4px;
-    class cernettes,vaughan,schneier general
+    class cernettes,vaughan,schneier,shannon general
     classDef sub stroke:#07DD00,stroke-width:4px;
     class turing,wiener sub
     classDef shr stroke:#649DF3,stroke-width:4px;
