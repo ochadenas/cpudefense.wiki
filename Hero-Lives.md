@@ -17,6 +17,7 @@ Grace Hopper | 1906 | 1992
 Dorothy Vaughan | 1910 | 2008
 Konrad Zuse | 1910 | 1995
 Alan Turing | 1912 | 1954
+Claude Shannon | 1916 | 2001
 Jack Kilby | 1923 | 2005
 Benoît Mandelbrot | 1924 | 2010
 Herbert W. Franke | 1927 | 2022
