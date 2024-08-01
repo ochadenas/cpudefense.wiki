@@ -35,7 +35,7 @@ graph TD;
     zuse(Zuse<br>increase lives)
     vaughan(Vaughan<br>decrease attacker speed)
     schneier(Schneier<br>decrease attacker strength)
-    shannon(Shannon<br>decrease coin strength)
+    diffie(Diffie<br>decrease coin strength)
     hollerith(Hollerith<br>increase starting info)
     franke(Franke<br>gain info over time)
     tramiel(Tramiel<br>increase refund)
@@ -49,26 +49,28 @@ graph TD;
     leibniz(Leibniz<br>enable MEM upgrade)
     ohm(Ohm<br>increase resistance)
     volta(Volta<br>increase R duration)
+    shannon(Shannon<br>convert heat to info)
+    boole(Boole<br>double hit chance)
     level(<br>stage 14 reached)
     level32(<br>stage 32 reached)
 
 
-    turing--level 5-->wiener
+    turing--level 5-->wiener--level 3-->boole
     lovelace--level 5-->pascal
-    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->shannon
+    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby
     knuth--level 3-->chappe
-    level-->level32-->ohm--level 3-->volta
+    level-->level32-->ohm--level 3-->volta--level 3-->shannon
 
     
     classDef eco stroke:#FF8400,stroke-width:4px;
     class hollerith,franke,mandelbrot,tramiel,osborne,hamilton eco
     classDef general stroke:#79D5FF,stroke-width:4px;
-    class cernettes,vaughan,schneier,shannon general
+    class cernettes,vaughan,schneier,diffie general
     classDef sub stroke:#07DD00,stroke-width:4px;
-    class turing,wiener sub
+    class turing,wiener,boole sub
     classDef shr stroke:#649DF3,stroke-width:4px;
     class lovelace,pascal shr
     classDef mem stroke:#774CC3,stroke-width:4px;
@@ -78,7 +80,7 @@ graph TD;
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
     classDef res stroke:#F0F0F0,stroke-width:4px;
-    class ohm,volta res
+    class ohm,volta,shannon res
 ```
 
 See also the page on the [lives of the heroes](Hero-Lives).
