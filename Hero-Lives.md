@@ -26,5 +26,6 @@ Jack Tramiel | 1928 | 2012
 Margaret Hamilton | 1936 |  
 Donald Knuth | 1938 |  
 Adam Osborne | 1939 | 2003
+Whit Diffie | 1944 |
 Sid Meier | 1954 |  
 Bruce Schneier | 1963 |  
