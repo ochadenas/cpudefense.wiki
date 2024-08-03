@@ -4,7 +4,15 @@ A clock synchronizes operations within the CPU and between the main board compon
 
 In this game, the clock is used to speed up [chip](Chips) operations. Every time the clock 'ticks', all cool down cycles are reset, and the chips can act again. This is especially effective for chip types with long cool down times, such as [SHR](SHR) or [MEM](MEM).
 
-There can only be one clock chip, but it can be anywhere on the board. It does not need to be near or even connected to the other chips.
+There can only be one clock chip, but it can be anywhere on the board. It does not need to be near or even connected to the other chips. The CLK chip can be upgraded and then ticks even faster.
+
+
+```mermaid
+    graph LR;
+    CLK(CLK)
+    classDef clk stroke:#FF973B,stroke-width:4px;
+    class CLK clk
+```
 
 ## Heat generation
 
