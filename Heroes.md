@@ -51,12 +51,13 @@ graph TD;
     volta(Volta<br>increase R duration)
     shannon(Shannon<br>convert heat to info)
     boole(Boole<br>double hit chance)
+    conway(Conway<br>double hit chance)
     level(<br>stage 14 reached)
     level32(<br>stage 32 reached)
 
 
     turing--level 5-->wiener--level 3-->boole
-    lovelace--level 5-->pascal
+    lovelace--level 5-->pascal--level 3-->conway
     lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
@@ -72,7 +73,7 @@ graph TD;
     classDef sub stroke:#07DD00,stroke-width:4px;
     class turing,wiener,boole sub
     classDef shr stroke:#649DF3,stroke-width:4px;
-    class lovelace,pascal shr
+    class lovelace,pascal,conway shr
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,hopper,leibniz mem
     classDef meta stroke:#FF3138,stroke-width:4px;
