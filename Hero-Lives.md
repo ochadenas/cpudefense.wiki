@@ -24,6 +24,7 @@ Benoît Mandelbrot | 1924 | 2010
 Herbert W. Franke | 1927 | 2022
 Jack Tramiel | 1928 | 2012
 Margaret Hamilton | 1936 |  
+John Conway | 1937 | 2020
 Donald Knuth | 1938 |  
 Adam Osborne | 1939 | 2003
 Whit Diffie | 1944 |
