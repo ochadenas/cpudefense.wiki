@@ -10,6 +10,8 @@ Select the starting level, access the settings dialogue and help pages, or just 
 
 This is a scene from the actual game. See how the attacking fragments come in through the circuit lines, trying to get to the CPU. Some chips are already placed, such as [SUB], [MEM] and [SHR]. There are also some resistors with coloured stripes. The annoying [SPLT] chip is a nuisance and should be removed.
 
+At the bottom, the scoreboard shows the current game state. **Inf** is the available information, **Wave** the current wave number and how many there are in the stage. If there are crypto coins to be gained in the stage, they will appear under **Coins** - also those that have been captured as “running coins”. The **Status** LEDs indicate the lives that are left, and **Temp** is the temperature sensor (beware of over-heating!).
+
 ![2](https://github.com/user-attachments/assets/1e893cea-3471-4e67-bb22-df732fc8aadc)
 
 ## Hero screen
