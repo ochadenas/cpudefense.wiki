@@ -62,7 +62,7 @@ graph TD;
     lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
-    vaughan--level 5-->zuse--level 3-->meier--level 3-->kilby--level 3-->neumann
+    cernettes--level 3-->zuse--level 3-->meier--level 3-->kilby--level 3-->neumann
     knuth--level 3-->chappe
     level-->level32-->ohm--level 3-->volta--level 3-->shannon
 
