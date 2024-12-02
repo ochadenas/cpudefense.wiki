@@ -59,7 +59,7 @@ graph TD;
 
     turing--level 5-->wiener--level 3-->boole
     lovelace--level 5-->pascal--level 3-->conway
-    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
+    lovelace--level 3-->cernettes--level 5-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     cernettes--level 3-->zuse--level 3-->meier--level 3-->kilby--level 3-->neumann
