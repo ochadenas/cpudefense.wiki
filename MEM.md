@@ -3,7 +3,7 @@ The MEM (memory) chip stores a value in the computer's RAM. Within this game, th
 This makes the MEM chip quite powerful, but there are three drawbacks:
 1. The recharge of MEM chip must be triggered manually ([tap](Tapping) the chip).
 2. The MEM chip has a long recharge time (compared to other chips).
-3. Wandering coins are completely immune to MEM chips.
+3. Wandering coins are completely immune to MEM chips. ( That's false (at least in version 1.50). It makes the internal value of coins to 0. So, MEM + SUB 1 would be enough. )
 
 At least the second issue can be mended using [CLK](CLK) chips, but beware of the additional heat that this will generate.
 
