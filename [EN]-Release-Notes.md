@@ -1,6 +1,8 @@
+# Release Notes
 
 
-# Version 1.59
+
+## Version 1.59
 
 New features:
 - The view is now scaled using buttons rather than the two-finger pinch gesture.
@@ -12,7 +14,7 @@ Bug fixes:
 - When importing save files, the message regarding different version statuses was unclear.
 
 
-# Version 1.58
+## Version 1.58
 
 New features:
 - Game can be exported and restored in the “settings” dialogue
@@ -28,7 +30,7 @@ Miscellaneous:
 - Inclusion of newer versions of some system libs.
 
 
-# Version 1.57
+## Version 1.57
 
 New features:
 - None.
@@ -41,7 +43,7 @@ Miscellaneous:
 
 
 
-# Version 1.56
+## Version 1.56
 
 New features:
 - The game view can be scaled using the "pinch" gesture.
@@ -56,7 +58,7 @@ Miscellaneous:
 
 
 
-# Version 1.55
+## Version 1.55
 
 New features:
 - Italian translation added
@@ -69,7 +71,7 @@ Miscellaneous:
 
 
 
-# Version 1.54
+## Version 1.54
 
 New features:
 - Explanatory text added to level 98. Fixes issue #214.
@@ -80,7 +82,7 @@ Bug fixes:
 
 
 
-# Version 1.53
+## Version 1.53
 
 New Features:
 - Added a “really fast forward” button (must be enabled in the settings)
@@ -94,7 +96,7 @@ Miscellaneous:
 
 
 
-# Version 1.52
+## Version 1.52
 
 New Features:
 - Stage numbers are optionally shown in hex (must be activated in Settings)
@@ -106,7 +108,7 @@ Bug fixes:
 
 
 
-# Version 1.51
+## Version 1.51
 
 New features:
 - When playing the first time in "endless", 4 coins are granted for free to help get things going.
@@ -124,7 +126,7 @@ Miscellaneous:
 
 
 
-# Version 1.50
+## Version 1.50
 
 New features:
 - Link to Wikipedia articles added for heroes and heroines
@@ -134,7 +136,7 @@ Bug fixes:
 
 
 
-# Version 1.49
+## Version 1.49
 
 New features:
 - New hero: John von Neumann
@@ -150,7 +152,7 @@ Miscellaneous:
 - Reduced cost of resistor chips
 
 
-# Version 1.48
+## Version 1.48
 
 Bug fixes:
 - No reward coins were awarded in Endless series after a game reset.
@@ -160,7 +162,7 @@ Miscellaneous:
 
 
 
-# Version 1.47
+## Version 1.47
 
 New features:
 - "Endless" series can be reset independently of the basic series.
@@ -171,7 +173,7 @@ Bug fixes:
 
 
 
-# Version 1.46
+## Version 1.46
 
 New features:
 - added a special Christmas level
@@ -182,7 +184,7 @@ Bug fixes:
 - corrected a migration problem
 
 
-# Version 1.45
+## Version 1.45
 
 New features:
 - The "mission briefing" text is now scrollable. This should avoid the text overlapping if it doesn't fit on the screen.
@@ -192,7 +194,7 @@ Bug fixes:
 
 
 
-# Version 1.44
+## Version 1.44
 
 New features:
 - New hero: John Conway
@@ -207,7 +209,7 @@ Miscellaneous:
 
 
 
-# Version 1.43
+## Version 1.43
 
 New features:
 - In “endless” mode, lost lives can be recovered for coins by tapping on the CPU.
@@ -217,7 +219,7 @@ Bug fixes:
 - The “quit level” dialogue now freezes the game.
 
 
-# Version 1.42
+## Version 1.42
 
 New features:
 - Stage number is displayed on the game screen
@@ -230,7 +232,7 @@ Miscellaneous:
 - The required "shortest path length" in endless mode has been raised for stage numbers > 200
 
 
-# Version 1.41
+## Version 1.41
 
 Bug fixes:
 - Fixed some problems when returning after switching apps
@@ -244,7 +246,7 @@ Miscellaneous:
 - Slightly changed the screen size of several game elements
 
 
-# Version 1.40
+## Version 1.40
 
 New features:
 - New heroes: Claude Shannon, George Boole, Whit Diffie
@@ -257,7 +259,7 @@ Bug fixes:
 - The game uses a default system font if the desired font is not available. This had led to crashes on some devices.
 
 
-# Version 1.39
+## Version 1.39
 
 New features:
 - Starting with "endless" stage 16, heroes may go on holiday. The player must choose one of several proposed heroes and grant leave to one of them.
@@ -272,7 +274,7 @@ Miscellaneous:
 
 
 
-# Version 1.38
+## Version 1.38
 
 New features:
 - The attackers held in the internal register of MEM and ACC are now released when selling the chip.
@@ -287,7 +289,7 @@ Miscellaneous:
 
 
 
-# Version 1.37
+## Version 1.37
 
 Bug fixes:
 - Fixed some bugs that occurred when re-entering the application.
@@ -297,7 +299,7 @@ Miscellaneous:
 
 
 
-# Version 1.36
+## Version 1.36
 
 New functions:
 - New chip type: Resistors
@@ -308,7 +310,7 @@ Bug fixes:
 - The level indicator on the welcome screen was limited to 99.
 
 
-# Version 1.35
+## Version 1.35
 
 Bug fixes:
 - Fixed an occasional game crash when there were lots of attackers.
@@ -316,7 +318,7 @@ Bug fixes:
 - MEM chips are no longer sold instantly.
 
 
-# Version 1.34
+## Version 1.34
 
 IMPORTANT: The "Endless" level series now has its own CryptoCoins and a separate set of heroes. The existing coins have been distributed proportionally. Under certain circumstances, the heroes had to be reset; in this case, the coins have been credited to you and you will have to hire the heroes again.
 The difficulty of the Endless levels has been drastically reduced in compensation.
@@ -332,7 +334,7 @@ Miscellaneous:
 - Tramiel is limited to level 5 now.
 - Upgrade of MEM chips is significantly more expensive and requires Leibniz.
 
-# Version 1.33
+## Version 1.33
 
 New Features:
 -    Two more levels were added, introducing SPLT and DUP.
@@ -343,7 +345,7 @@ Miscellaneous:
 -    Chips now target cryptocoins first
 
 
-# Version 1.32
+## Version 1.32
 
 New Features:
 -    New hero added: Margaret Hamilton
@@ -353,7 +355,7 @@ Bugfixes:
 -    Two MEM chips could swallow the same attacker simultaneously.
 
 
-# Version 1.31
+## Version 1.31
 
 New Features:
 -    Two more types of "negative" chips: DUP and SPLT
@@ -368,7 +370,7 @@ Miscellaneous:
 -    Removal cost of negative chips depend on how many have already been removed.
 
 
-# Version 1.30
+## Version 1.30
 
 New Features:
 -    new hero: Claude Chappe
@@ -386,7 +388,7 @@ Miscellaneous:
 -    Changed the order of some levels in "normal" mode to make the difficulty progress more consistently.
 
 
-# Version 1.29
+## Version 1.29
 
 New Features:
 - New design for welcome screen. Moved "start new game" to "settings". Added Release Notes in "info" section.
@@ -402,7 +404,7 @@ Miscellaneous:
 
 
 
-# Version 1.28
+## Version 1.28
 
 New Features:
 - New "endless" level series
@@ -420,7 +422,7 @@ Miscellaneous:
 
 
 
-# Version 1.27
+## Version 1.27
 
 New Features:
 - Chips can be bought and sold even when game is paused.
@@ -440,7 +442,7 @@ Miscellaneous:
 - Changed the way how "game speed" is handled
 
 
-# Version 1.26
+## Version 1.26
 
 New Features:
 - new "settings" and "about" dialog
@@ -460,12 +462,12 @@ Miscellaneous:
 - LEDs now go out instead of turning red
 
 
-# Version 1.25
+## Version 1.25
 
 Version withdrawn due to a serious bug.
 
 
-# Version 1.24
+## Version 1.24
 
 New Features:
 - new background pictures
@@ -480,12 +482,12 @@ Miscellaneous:
 - replaced Android system style dialogs by custom design
 
 
-# Version 1.23
+## Version 1.23
 
 Version skipped, not published.
 
 
-# Version 1.22
+## Version 1.22
 
 New Features:
 - hero added: Sid Meier
@@ -502,7 +504,7 @@ Miscellaneous:
 - changed appearance of speed control buttons
 
 
-# Version 1.21
+## Version 1.21
 
 New Features:
 - game runs more smoothly
@@ -512,7 +514,7 @@ Bugfixes:
 
 
 
-# Version 1.20
+## Version 1.20
 
 New Features:
 - new heroine: Grace Hopper
@@ -529,7 +531,7 @@ Miscellaneous:
 - changed strength of heroes' strengths and upgrade costs
 
 
-# Version 1.19
+## Version 1.19
 
 New Features:
 - graphical improvements throughout the game
@@ -544,7 +546,7 @@ Miscellaneous:
 - cleanup of hero "tech tree"
 
 
-# Version 1.18
+## Version 1.18
 
 Bugfixes:
 - Coins were not refunded when resetting heroes
@@ -556,7 +558,7 @@ Miscellaneous:
 
 
 
-# Version 1.17
+## Version 1.17
 
 - Added 'turbo' mode for replaying levels with increased difficulty.
 - Added level 26.
@@ -565,7 +567,7 @@ Miscellaneous:
 
 
 
-# Version 1.16
+## Version 1.16
 
 - Performance improvements
 - Hero cards and coin symbols now scale with screen resolution
@@ -575,7 +577,7 @@ Miscellaneous:
 
 
 
-# Version 1.15
+## Version 1.15
 
 Bugfixes:
 - size of text and game elements scales with screen resolution,
@@ -585,7 +587,7 @@ Miscellaneous:
 - increased effect of H. W. Franke
 
 
-# Version 1.14
+## Version 1.14
 
 New features:
 - added level 24 and 25
@@ -602,7 +604,7 @@ Miscellaneous:
 
 
 
-# Version 1.13
+## Version 1.13
 
 New features:
 - added level 22 and 23
@@ -618,7 +620,7 @@ Miscellaneous:
 - tapping on the CPU no longer pauses the game. (This was annoying on cluttered maps.)
 
 
-# Version 1.12
+## Version 1.12
 
 published to F-Droid
 
