@@ -2,7 +2,7 @@
 
 
 
-# Version 1.59
+## Version 1.59
 
 Neue Funktionen:
 - Skalieren der Ansicht erfolgt über Buttons statt über den Zweifingergriff.
@@ -15,7 +15,7 @@ Fehlerbehebungen:
 
 
 
-# Version 1.58
+## Version 1.58
 
 Neue Funktionen:
 - Das Spiel kann im Dialogfeld „Einstellungen“ exportiert und wiederhergestellt werden
@@ -31,7 +31,7 @@ Sonstiges:
 - Einbindung neuerer Versionen einiger System-Bibliotheken.
 
 
-# Version 1.57
+## Version 1.57
 
 Neue Funktionen:
 - Keine.
@@ -43,7 +43,7 @@ Sonstiges:
 - Kompilierung für Target-SDK 36
 
 
-# Version 1.56
+## Version 1.56
 
 Neue Funktionen:
 - Die Spielansicht kann durch die „Zweifingergeste“ skaliert werden.
@@ -57,7 +57,7 @@ Sonstiges:
 - Helden, die in den Urlaub gehen, müssen jedes Mal neu ausgewählt werden, wenn ein Urlaubslevel erneut betreten wird (issue #210).
 
 
-# Version 1.55
+## Version 1.55
 
 Neue Funktionen:
 - Italienische Übersetzung hinzugefügt
@@ -69,7 +69,7 @@ Sonstiges:
 - Aktualisierung der Build-Umgebung, API-Modernisierungen
 
 
-# Version 1.54
+## Version 1.54
 
 Neue Funktionen:
 - Erläuternder Text zu Level 98 hinzugefügt. Behebt Issue #214.
@@ -78,7 +78,7 @@ Fehlerbehebungen:
 - Der Verkauf von Chips, die von Neumann erstellt wurden, konnte absurd hohe Mengen an Informationen liefern. Diese Chips werden jetzt nur noch für maximal 8 Bit verkauft. Behebt Issue #211.
 - Chips, die von Neumann erstellt wurden, sind nun auf Stufe 10 begrenzt. Behebt Issue #207.
 
-# Version 1.53
+## Version 1.53
 
 Neue Funktionen:
 - Neue Schaltfläche „Schneller Zeitraffer“ (muss in den Einstellungen aktiviert werden)
