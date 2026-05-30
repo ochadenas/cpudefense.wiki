@@ -16,4 +16,4 @@
 ---
 
 ### Release Notes
-* [%5BEN%5D-Release-Notes](English)
+* [English](%5BEN%5D-Release-Notes)
