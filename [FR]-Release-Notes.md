@@ -1,0 +1,91 @@
+# Notes de version
+
+
+
+## Version 1.59
+
+Nouvelles fonctionnalités :
+- Le zoom s´effectue désormais à l´aide de boutons plutôt qu´en pinçant avec deux doigts.
+- La sélection des niveaux défile automatiquement jusqu´à la fin de la liste.
+
+Corrections de bugs :
+- Ajustements supplémentaires pour le mode « Edge-to-Edge »
+- Correction du bug #249 (espérons-le)
+- Lors de l´importation des sauvegardes, le message concernant les versions différentes était incompréhensible.
+
+
+## Version 1.58
+
+Nouvelles fonctionnalités :
+- La partie peut être exportée et restaurée dans la boîte de dialogue « Paramètres »
+- L'affichage du jeu prend désormais en charge le mode « edge to edge » (plein écran)
+
+Corrections de bugs :
+- Correction d'un problème de défilement (issue #247)
+- Correction de l'affichage des puces MEM comportant plusieurs registres internes (issue #233)
+- L'ajout de puces supplémentaires pouvait entraîner une boucle infinie lors de la création d'un niveau
+
+Divers :
+- Le niveau minimum du SDK est passé de 21 à 23 (correspondant à Android 6)
+- Intégration de versions plus récentes de certaines bibliothèques système.
+
+
+## Version 1.57
+
+Nouvelles fonctionnalités :
+- Aucune.
+
+Corrections de bogues :
+- Optimisation du code désactivée afin d'éviter le plantage de l'application
+
+Divers :
+- Utilisation du SDK cible 36
+
+## Version 1.56
+
+Nouvelles fonctionnalités :
+- L'affichage du jeu peut être redimensionné à l'aide du geste de « pincement ».
+
+Corrections de bugs :
+- Correction des types de puces disponibles et du nombre de vagues pour les niveaux 22 et 32
+- Amélioration de la visibilité du contour autour des puces MEM actives (issue #233).
+- La disposition graphique des niveaux avait tendance à être plutôt allongée sur les appareils de grande taille.
+
+Divers :
+- Les héros partant en vacances doivent être resélectionnés à chaque fois qu'un niveau de congé est sélectionné (issue #210).
+
+
+## Version 1.55
+
+Nouvelles fonctionnalités :
+- Traduction en italien ajoutée
+
+Correction de bugs :
+aucune
+
+Divers :
+- mise à jour de l'environnement de compilation, modernisation de l'API
+
+
+
+## Version 1.54
+
+Nouvelles fonctionnalités :
+- Ajout d'un texte explicatif au niveau 98. Résout le problème #214.
+
+Correction de bugs :
+- La vente de puces créées par von Neumann pouvait produire des quantités d'informations insensées. Ces puces ne se vendent plus que pour 8 bits maximum. Résout le problème #211.
+- Les puces créées par von Neumann sont désormais limitées au niveau 10. Résout le problème #207.
+
+
+## Version 1.53
+
+Nouvelles fonctionnalités :
+- Ajout d'un bouton « fast forward rapide » (doit être activé dans les paramètres)
+
+Corrections de bugs :
+- le numéro de niveau n'était pas affiché en hex lorsqu'on échouait à un niveau
+
+Divers :
+- Le mode « fast forward » est devenu légèrement plus lent
+- Nouvelle entrée « Le saviez-vous ».
