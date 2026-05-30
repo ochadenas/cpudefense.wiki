@@ -17,3 +17,6 @@
 
 ### Release Notes
 * [English](%5BEN%5D-Release-Notes)
+* [Deutsch](%5BDE%5D-Release-Notes)
+* [Français](%5BFR%5D-Release-Notes)
+* [Italiano](%5BIT%5D-Release-Notes)
