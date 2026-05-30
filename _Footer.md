@@ -1,1 +1,1 @@
-![deko_wiki](https://github.com/ochadenas/cpudefense/assets/103358290/71163609-f625-48d4-bb99-01fe8e45de74)
+<img width="2500" height="200" alt="deko_wiki" src="https://github.com/user-attachments/assets/59d7e3b7-95b7-43d1-a6ae-195448d4dc2f" />
