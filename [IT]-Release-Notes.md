@@ -1,6 +1,6 @@
 # Nota di versione
 
-## Versione 1.59
+## Versione 1.60
 
 Nuove funzionalità:
 - I pulsanti Zoom in / Zoom out possono essere disabilitati nella finestra delle Impostazioni.
