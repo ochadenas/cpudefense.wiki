@@ -20,7 +20,7 @@ graph LR;
     class none1,none2 none
 ```
 
-## Getting rid of it
+## Removal
 You need to pay some information to get rid of unwanted chips like this
 
-There is a hero called **Jack Kilby** who helps you get rid of unwanted chips at the start of most levels, and **Margaret Hamilton** reduces the costs of getting rid of them.
+There is a hero called **Jack Kilby** who can reduce the number of unwanted chips appearing at the start of most levels, and **Margaret Hamilton** reduces the costs of getting rid of them.
