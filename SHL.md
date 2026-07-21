@@ -25,7 +25,7 @@ graph LR;
     classDef SHL stroke:#BA0600,stroke-width:4px;
     classDef none stroke:#FFFFFF,stroke-width:0px;
     class shl1,shl2,shl3,shl4,shl5,shl6 SHL
-    class none1,none2 none
+    class none1,none2,none3,none4 none
 ```
 
 ## Removal
