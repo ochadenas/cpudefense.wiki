@@ -11,6 +11,7 @@ level | SUB | SHR | MEM | CLK | R   |  1. ACC | 2. ACC | 3. ACC | 4. ACC
 Cost of removing unwanted chips for each time:\
 *this section may contain wrong info*
 
+--|--|--|--
 removing chip no. | 1 | 2 | 3
 cost | 8 | 16 | **needs more info**
 
