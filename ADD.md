@@ -1,6 +1,7 @@
 The ADD chip is an unwanted chip that can be removed from the board.
 
-It does the exact opposite of the SUB chip. Each time it operates on an attacker, it adds its own value to the attacker's value.
+## Operation
+It does the exact opposite of the SUB chip. Each time it operates on an attacker, it adds its own value to the attacker's value, which can increase the attacker's length and the amount of [information](https://github.com/ochadenas/cpudefense/wiki/Information) you get from destroying it.
 
 ```mermaid
 graph LR;
@@ -18,6 +19,8 @@ graph LR;
     class add1,add2,add3 ADD
     class none1,none2 none
 ```
+
+## Getting rid of it
 You need to pay some information to get rid of unwanted chips like this
 
 There is a hero called **Jack Kilby** who helps you get rid of unwanted chips at the start of most levels, and **Margaret Hamilton** reduces the costs of getting rid of them.
