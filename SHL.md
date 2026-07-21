@@ -17,9 +17,9 @@ graph LR;
     shl6(SHL 2)
     none4( ) 
 
-    none1--1-->shl1--10-->shl2--0100-->shl3--010000-->none2
+    none1--1-->shl1--10-->shl2--0100-->shl3--01_0000-->none2
 
-    none3--0101-->shl4--1010-->shl5--010100-->shl6--01010000(x50)-->none4
+    none3--0101-->shl4--1010-->shl5--01_0100-->shl6--0101_0000(x50)-->none4
 
     classDef general stroke:#79D5FF,stroke-width:4px;
     classDef SHL stroke:#BA0600,stroke-width:4px;
