@@ -1,4 +1,4 @@
-The ADD chip is an unwanted chip that can be removed from the board using information.
+The ADD chip is an unwanted chip that can be removed from the board.
 
 It does the exact opposite of the SUB chip. Each time it operates on an attacker, it adds its own value to the attacker's value.
 
