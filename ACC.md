@@ -2,7 +2,7 @@
 
 The ACC chip takes two numbers and combines them. That means, it swallows the first attacker, waits for a second one, and then performs its action. You will notice that the chip changes to an "activated" state. It doesn't matter whether the two numbers come in on the same path or through two different links.
 
-When it swallows an attacker, you recieve information for that attacker.
+When it swallows an attacker, its information is credited on the score board.
 
 Unlike other chips, the accumulator can only be upgraded twice. The operation performed depends on the upgrade.
 
