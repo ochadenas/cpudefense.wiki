@@ -2,6 +2,8 @@
 
 The ACC chip takes two numbers and combines them. That means, it swallows the first attacker, waits for a second one, and then performs its action. You will notice that the chip changes to an "activated" state. It doesn't matter whether the two numbers come in on the same path or through two different links.
 
+When it swallows an attacker, you recieve information for that attacker.
+
 Unlike other chips, the accumulator can only be upgraded twice. The operation performed depends on the upgrade.
 
 ## Addition
@@ -103,7 +105,7 @@ The main purpose of ACC is to reduce the attacker's frequency; in fact, it takes
 
 After the 2nd upgrade, in the **&** version, ACC massively reduces the strength of the attackers, making it a very strong chip. It has two drawbacks:
 - The base price of ACC goes up if there are already other chips of the same type, and
-- Cryptocoins are completey unaffected by ACC.
+- Crypto-coins are completely unaffected by ACC.
 
 
 Note that the operation is executed in the moment when the second attacker enters the chip. That means, if you upgrade the ACC chip while it is in activated state, the operation will already benefit from the upgrade.
