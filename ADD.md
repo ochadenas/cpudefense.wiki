@@ -1,0 +1,23 @@
+The ADD chip is an unwanted chip that can be removed from the board using information.
+
+It does the exact opposite of the SUB chip. Each time it operates on an attacker, it adds its own value to the attacker's value.
+
+```mermaid
+graph LR;
+    none1( )
+    add1(ADD 1)
+    add2(ADD 2)
+    add3(ADD 1)
+    none2( ) 
+
+    none1--01-->add1--10-->add2--0100-->add3--0101-->none2
+
+    classDef general stroke:#79D5FF,stroke-width:4px;
+    classDef ADD stroke:#BA0600,stroke-width:4px;
+    classDef none stroke:#FFFFFF,stroke-width:0px;
+    class add1,add2,add3 ADD
+    class none1,none2 none
+```
+You need to pay some information to get rid of unwanted chips like this
+
+There is a hero called **Jack Kilby** who helps you get rid of unwanted chips at the start of most levels, and **Margaret Hamilton** reduces the costs of getting rid of them.
