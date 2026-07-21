@@ -1,7 +1,7 @@
-The ADD chip is an undesired [chip](https://github.com/ochadenas/cpudefense/wiki/Chips) that buffs the [attackers](https://github.com/ochadenas/cpudefense/wiki/Attackers) instead of trying to kill them or reducing their strength. You definitely want to get rid of it.
+The ADD chip is an undesired [chip](Chips) that buffs the [attackers](Attackers) instead of trying to kill them or reducing their strength. You definitely want to get rid of it.
 
 ## Operation
-It does the exact opposite of the [SUB chip](https://github.com/ochadenas/cpudefense/wiki/SUB). Each time it operates on an attacker, it adds its own value to the attacker's value, which can increase the attacker's length and the amount of [information](https://github.com/ochadenas/cpudefense/wiki/Information) you get from destroying it.
+It does the exact opposite of the [SUB](SUB) chip. Each time it operates on an attacker, it adds its own value to the attacker's value, which can increase the attacker's length and the amount of [information](Information) you get from destroying it.
 
 ```mermaid
 graph LR;
