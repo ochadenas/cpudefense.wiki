@@ -1,4 +1,4 @@
-In **Chip Defense**, logical circuits (*chips*) are the basic defense against the attackers. They apply some kind of logical or mathematical operation on the attacking numbers (except for the CLK chip, which acts like a "resetter" instead), hopefully reducing their strength or taking them out of play.
+In **Chip Defense**, logical circuits (*chips*) are the basic defense against the attackers. Most of them apply some kind of logical or mathematical operation on the attacking numbers, hopefully reducing their strength or taking them out of play. Some have special abilities like speeding up other chips or slowing attackers down.
 
 Each chip can act on an attacker that is within its range, but only one at a time. The chips have a certain _recharge time_ (except for the resistor (R)), before they can operate again. On the other hand, if they are fast enough, they can even hit the same attacker more than once. _(Of course, this is not how actual computers work. Chip Defense is only a game.)_
 
