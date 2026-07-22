@@ -29,4 +29,4 @@ Name|Birth|Death
 [Adam Osborne](https://en.wikipedia.org/wiki/Adam_Osborne) | 1939 | 2003
 [Whit Diffie](https://en.wikipedia.org/wiki/Whitfield_Diffie) | 1944 |
 [Sid Meier](https://en.wikipedia.org/wiki/Sid_Meier) | 1954 |  
-Bruce Schneier(https://en.wikipedia.org/wiki/Bruce_Schneier) | 1963 |  
+[Bruce Schneier](https://en.wikipedia.org/wiki/Bruce_Schneier) | 1963 |  
