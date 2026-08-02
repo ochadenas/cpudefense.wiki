@@ -12,6 +12,7 @@ Name|Birth|Death
 [Georg Ohm](https://en.wikipedia.org/wiki/Georg_Ohm) | 1789 | 1854
 [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace) | 1815 | 1852
 [George Boole](https://en.wikipedia.org/wiki/George_Boole) | 1815 | 1864 
+[Émile Baudot](https://en.wikipedia.org/wiki/%C3%89mile_Baudot) | 1845 | 1903 
 [Herman Hollerith](https://en.wikipedia.org/wiki/Herman_Hollerith) | 1860 | 1929
 [Norbert Wiener](https://en.wikipedia.org/wiki/Norbert_Wiener) | 1894 | 1964
 [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) | 1906 | 1992
