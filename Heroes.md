@@ -53,6 +53,7 @@ graph TD;
     boole(Boole<br>double hit chance)
     conway(Conway<br>double hit chance)
     neumann(von Neumann<br>additional chips)
+    spaerck(Spärck Jones<br>limit paths)
     level(<br>stage 14 reached)
     level32(<br>stage 32 reached)
 
@@ -62,7 +63,7 @@ graph TD;
     lovelace--level 3-->cernettes--level 5-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
-    cernettes--level 3-->zuse--level 3-->meier--level 3-->kilby--level 3-->neumann
+    cernettes--level 3-->zuse--level 3-->meier--level 3-->kilby--level 3-->neumann--level 3-->spaerck
     knuth--level 3-->chappe
     level-->level32-->ohm--level 3-->volta--level 3-->shannon
 
@@ -78,7 +79,7 @@ graph TD;
     classDef mem stroke:#774CC3,stroke-width:4px;
     class knuth,hopper,leibniz mem
     classDef meta stroke:#FF3138,stroke-width:4px;
-    class meier,zuse,kilby,neumann meta
+    class meier,zuse,kilby,neumann,spaerck meta
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
     classDef res stroke:#F0F0F0,stroke-width:4px;
