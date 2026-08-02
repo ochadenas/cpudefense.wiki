@@ -23,6 +23,7 @@ Name|Birth|Death
 [Benoît Mandelbrot](https://en.wikipedia.org/wiki/Benoit_Mandelbrot) | 1924 | 2010
 [Herbert W. Franke](https://en.wikipedia.org/wiki/Herbert_W._Franke) | 1927 | 2022
 [Jack Tramiel](https://en.wikipedia.org/wiki/Jack_Tramiel) | 1928 | 2012
+[Karen Spärck Jones](https://en.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones) | 1935 | 2007
 [Margaret Hamilton](https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)) | 1936 |  
 [John H. Conway](https://en.wikipedia.org/wiki/John_Horton_Conway) | 1937 | 2020
 [Donald E. Knuth](https://en.wikipedia.org/wiki/Donald_Knuth) | 1938 |  
