@@ -15,6 +15,7 @@ Name|Birth|Death
 [Émile Baudot](https://en.wikipedia.org/wiki/%C3%89mile_Baudot) | 1845 | 1903 
 [Herman Hollerith](https://en.wikipedia.org/wiki/Herman_Hollerith) | 1860 | 1929
 [Norbert Wiener](https://en.wikipedia.org/wiki/Norbert_Wiener) | 1894 | 1964
+[John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) | 1903 | 1957
 [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper) | 1906 | 1992
 [Dorothy Vaughan](https://en.wikipedia.org/wiki/Dorothy_Vaughan) | 1910 | 2008
 [Konrad Zuse](https://en.wikipedia.org/wiki/Konrad_Zuse) | 1910 | 1995
