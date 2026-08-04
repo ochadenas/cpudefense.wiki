@@ -60,10 +60,10 @@ graph TD;
 
     turing--level 5-->wiener--level 3-->boole
     lovelace--level 5-->pascal--level 3-->conway
-    lovelace--level 3-->cernettes--level 5-->vaughan--level 3-->schneier--level 3-->diffie
+    lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
-    cernettes--level 3-->zuse--level 3-->kilby--level 3-->neumann--level 3-->spaerck
+    cernettes--level 5-->zuse--level 3-->kilby--level 3-->neumann--level 3-->spaerck
     zuse--level 5-->meier
     knuth--level 3-->chappe
     level-->level32-->ohm--level 3-->volta--level 3-->shannon
@@ -82,7 +82,7 @@ graph TD;
     classDef game stroke:#FF3138,stroke-width:4px;
     class zuse,kilby,neumann,spaerck game
     classDef meta stroke:#4D001F,stroke-width:4px;
-    class meier game
+    class meier meta
     classDef clk stroke:#FF973B,stroke-width:4px;
     class chappe clk
     classDef res stroke:#F0F0F0,stroke-width:4px;
