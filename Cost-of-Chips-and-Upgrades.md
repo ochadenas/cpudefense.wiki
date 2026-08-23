@@ -16,19 +16,29 @@ Having the [hero](heroes) _Adam Osborne_ reduces the upgrade price by 5% per rec
 
 # Unwanted chips
 
-## Annoyance level
-
-| NOP | ADD | SHL | SPLT | DUP
---|--|--|--|--|--
-annoyance level | 0.5  | 1.0 | 1.2 | 1.6 | 2.0
 
 ## Removal cost
 
 
+chip no.  | NOP | ADD | SHL | SPLT | DUP
+--|--|--|--|--|--
+1st | 10 | 10 | 10 | 10 | 10 
+2nd | 20 | 20 | 20 | 20 | 20 
+3rd | 40 | 40 | 40 | 40 | 40 
+4th | 70 | 70 | 70 | 70 | 70 
+5th | 110 | 110 | 110 | 110 | 110 
 
 
 
 A hero named _Margaret Hamilton_ reduces the unwanted chip removal price by 8% per recruiting level
+
+
+annoyance level  | NOP | ADD | SHL | SPLT | DUP
+--|--|--|--|--|--
+relative difficulty | 0.5  | 1.0 | 1.2 | 1.6 | 2.0
+
+
+
 
 ## ACC cost
 
