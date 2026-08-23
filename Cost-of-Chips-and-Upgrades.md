@@ -12,7 +12,14 @@ level | SUB | SHR | MEM | CLK | R   |  1. ACC | 2. ACC | 3. ACC | 4. ACC
 
 Each upgrade to the next level costs (sum of the upgrades so far) * 150%. The exception is the [MEM chip](MEM) which is considered so powerful that the upgrade price is higher than for the others.
 
+## Hero bonus
+
 Having the [hero](heroes) _Adam Osborne_ reduces the upgrade price by 5% per recruiting level.
+
+
+## ACC cost
+
+[ACC chip](ACC) cost depend on how many there are already. The additional cost is (ACC count)³. 
 
 # Unwanted chips
 
@@ -28,7 +35,7 @@ chip no.  | NOP | ADD | SHL | SPLT | DUP
 4th | 70 | 70 | 70 | 70 | 70 
 5th | 110 | 110 | 110 | 110 | 110 
 
-
+## Hero bonus
 
 A hero named _Margaret Hamilton_ reduces the unwanted chip removal price by 8% per recruiting level
 
@@ -38,8 +45,3 @@ annoyance level  | NOP | ADD | SHL | SPLT | DUP
 relative difficulty | 0.5  | 1.0 | 1.2 | 1.6 | 2.0
 
 
-
-
-## ACC cost
-
-[ACC chip](ACC) cost depend on how many there are already. The additional cost is (ACC count)³. 
