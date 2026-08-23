@@ -39,6 +39,9 @@ chip no.  | NOP | ADD | SHL | SPLT | DUP
 
 A hero named _Margaret Hamilton_ reduces the unwanted chip removal price by 8% per recruiting level
 
+## Difficulty
+
+The "annoyance level" of the chips is used to estimate the stage's difficulty.
 
 annoyance level  | NOP | ADD | SHL | SPLT | DUP
 --|--|--|--|--|--
