@@ -1,5 +1,7 @@
 # Release Notes
 
+## Version 1.63
+
 New features:
 - added buttons to buy several SUB or SHR chips at once
 - on the welcome screen, added a small LED block indicating the series
