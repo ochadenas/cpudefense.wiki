@@ -53,7 +53,7 @@ graph TD;
     boole(Boole<br>double hit chance)
     conway(Conway<br>double hit chance)
     neumann(von Neumann<br>additional chips)
-    spaerck(Spärck Jones<br>limit attacker paths only in endless mode&)
+    spaerck("Spärck Jones<br>limit attacker paths (only in endless mode)")
     level(<br>stage 14 reached)
     level32(<br>stage 32 reached)
 
