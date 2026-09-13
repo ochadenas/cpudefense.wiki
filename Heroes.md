@@ -53,9 +53,10 @@ graph TD;
     boole(Boole<br>double hit chance)
     conway(Conway<br>double hit chance)
     neumann(von Neumann<br>additional chips)
-    spaerck("Spärck Jones<br>limit attacker paths (only in endless mode)")
+    spaerck(Spärck Jones<br>limit attacker paths)
     level(<br>stage 14 reached)
     level32(<br>stage 32 reached)
+    endless(<br>endless mode reached)
 
 
     turing--level 5-->wiener--level 3-->boole
@@ -63,7 +64,7 @@ graph TD;
     lovelace--level 3-->cernettes--level 3-->vaughan--level 3-->schneier--level 3-->diffie
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
-    cernettes--level 5-->zuse--level 3-->kilby--level 3-->neumann--level 3-->spaerck
+    cernettes--level 5-->zuse--level 3-->kilby--level 3-->neumann--level 3-->endless-->spaerck
     zuse--level 5-->meier
     knuth--level 3-->chappe
     level-->level32-->ohm--level 3-->volta--level 3-->shannon
