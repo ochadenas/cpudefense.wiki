@@ -65,7 +65,7 @@ graph TD;
     level-->knuth--level 5-->hopper--level 3-->leibniz
     hollerith--level 3-->franke--level 3-->osborne--level 3-->tramiel--level 3-->mandelbrot--level 3-->hamilton
     cernettes--level 5-->zuse--level 3-->kilby--level 3-->neumann--level 3-->endless-->spaerck
-    zuse--level 5-->meier
+    zuse--level 3-->meier
     knuth--level 3-->chappe
     level-->level32-->ohm--level 3-->volta--level 3-->shannon
 
