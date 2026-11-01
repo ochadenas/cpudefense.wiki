@@ -1,5 +1,16 @@
 # Nota di versione
 
+## Versione 1.65
+
+Nuove funzionalità:
+- Introdotti gli “Obiettivi” (32 finora)
+
+Varie:
+- Miglioramenti al processo di build (grazie a grimreaper)
+- Pulizia del codice
+- Versione target dell'SDK: 37
+
+
 ## Versione 1.64
 
 Nuove funzionalità:
