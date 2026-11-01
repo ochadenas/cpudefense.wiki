@@ -1,5 +1,15 @@
 # Notes de version
 
+## Version 1.65
+
+Nouvelles fonctionnalités :
+- Ajout des « Succès » (32 pour le moment)
+
+Divers :
+- Améliorations du processus de compilation (merci à grimreaper)
+- Nettoyage du code
+- Version cible du SDK : 37
+
 ## Version 1.64
 
 Nouvelles fonctionnalités :
