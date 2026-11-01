@@ -3,6 +3,16 @@
 ## Version 1.64
 
 Neue Funktionen:
+- „Erfolge“ eingeführt (bisher 32)
+
+Sonstiges:
+- Verbesserungen im Build-Prozess (dank grimreaper)
+- Aufräumarbeiten im Code
+- SDK Target-Version 37
+
+## Version 1.64
+
+Neue Funktionen:
 - Die Schaltfläche zum Kauf mehrerer Updates ist für alle Arten von Chips verfügbar (Issue #262)
 
 Fehlerbehebungen:
