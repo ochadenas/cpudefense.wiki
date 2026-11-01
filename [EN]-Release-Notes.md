@@ -1,5 +1,15 @@
 # Release Notes
 
+## Version 1.65
+
+New features:
+- Introduced "Achievements" (32 so far)
+
+Miscellaneous:
+- Improvements to the build process (thanks to grimreaper)
+- Code cleanup
+- SDK target version 37
+
 ## Version 1.64
 
 New features:
